@@ -1,0 +1,1681 @@
+{
+ "bench": "rta-bench-1",
+ "task": "2022-named",
+ "seed": 2,
+ "model": {
+  "name": "gpt-5.6-luna",
+  "provider": "OpenAI",
+  "access": "OpenAI-compatible gateway, reasoning_effort none, JSON mode",
+  "training_cutoff": "2026-02-16",
+  "open_weights": false,
+  "parameters": null,
+  "call": {
+   "provider": "openai",
+   "model": "gpt-5.6-luna",
+   "reasoning_effort": "none",
+   "temperature": 0.2,
+   "max_tokens": 2000,
+   "json_mode": true,
+   "api_seed": 2,
+   "system_prompt_sha256": "0aa00937be0942da26653df3a645bce43153b5ef86761e36b962bb8ee3e4a352"
+  }
+ },
+ "contamination": "may_remember",
+ "settings": {
+  "universe": "megacap",
+  "decide_every": 5,
+  "max_positions": 10,
+  "position_size": null,
+  "news": true,
+  "max_news": 3,
+  "execution": "plain",
+  "cash": 100000.0,
+  "slippage_bps": 5.0,
+  "commission_per_share": 0.0,
+  "costs": "realistic",
+  "mode": "long_only",
+  "period": "2022",
+  "blind": false,
+  "start": "2022-01-03",
+  "end": "2022-12-30"
+ },
+ "data": {
+  "version": "2022-12-30",
+  "prices_sha256": "6377384cd1902329bf69dcb85338335b15f0e9e4485a753ad005cd370c9238fc",
+  "news_sha256": "d5bf10935f3f2842f2f70e07be9faaa8f2e5b63e720c0825ff713e40e611a468"
+ },
+ "record": {
+  "run_id": "20261114-022058-rtabench-e9-luna-gpt-5-6-luna-named-2022-2022-news-realistic",
+  "riskaware": {
+   "version": "0.7.2",
+   "git_commit": "6cb7146b71cf"
+  },
+  "created_utc": "2026-11-14T08:21:14+00:00",
+  "files_sha256": {
+   "manifest.json": "92dcbbd371e1b4bec77d7ec15b39eae24f912bfdc01749c78604859501268dfc",
+   "metrics.json": "613de6f11e27417abacb964280238a8e792ac0e6c17e7ffe51a720d51dbccbb3",
+   "equity.csv": "9e07e78748ca7aa53f6e8281bf5245ed27c983143e496df03002c863347f972d",
+   "trades.csv": "30a5893a3e9e11217272a88dfe0577d8025190e4584e3d7a0e8f85632c30587c",
+   "decisions.csv": "dc9780e7d0af1c66e9796a28685af576bdb84cb02372eeb88aa73db8955a3e6e",
+   "policy_log.json": "a63c91fe9b7a9c0eb8d46114ef1a00cb4d98186212d6b28a9587f4eb4e28058d"
+  },
+  "replies_sha256": "79234578c0b29d16efee36d6b92dafabd63a2d529607d76ae38f39e07bbc0238",
+  "observations_sha256": "808ef80121ab4ec40d779eb9355fcbfdfdbfa19c428f803342d611e5851bee42",
+  "costs_seen_by_model": "realistic",
+  "rescored_from": null
+ },
+ "look_ahead_check": "pass",
+ "metrics": {
+  "total_return": -0.077766,
+  "cagr": -0.078644,
+  "volatility": 0.139353,
+  "sharpe": -0.617438,
+  "sortino": -0.919446,
+  "max_drawdown": -0.155076,
+  "calmar": -0.507133,
+  "win_rate": 0.357143,
+  "profit_factor": 0.283539,
+  "round_trips": 42.0,
+  "avg_holding_days": 105.159711,
+  "turnover": 1.090068,
+  "avg_exposure": 0.65827,
+  "trades": 78.0,
+  "excess_vs_equal_weight": 0.045735,
+  "excess_vs_spy": 0.108698
+ },
+ "vs_spy": {
+  "beta": 0.536278,
+  "alpha_annual": 0.017311,
+  "excess_return_annual": 0.106681,
+  "information_ratio": 0.865134,
+  "t_stat_excess": 0.861694,
+  "sharpe_ci95_low": -2.495659,
+  "sharpe_ci95_high": 1.353263,
+  "p_sharpe_above_spy": 0.7135,
+  "days": 250.0
+ },
+ "anchors": {
+  "spy": {
+   "total_return": -0.186464,
+   "sharpe": -0.79525,
+   "max_drawdown": -0.244964
+  },
+  "equal_weight": {
+   "total_return": -0.123501,
+   "sharpe": -0.528791,
+   "max_drawdown": -0.230743
+  }
+ },
+ "after_cutoff": null,
+ "analysis": {
+  "run_id": "20261114-022058-rtabench-e9-luna-gpt-5-6-luna-named-2022-2022-news-realistic",
+  "strategy": "rtabench_e9_luna-gpt-5.6-luna-named-2022-s2",
+  "kind": "policy",
+  "period": "2022",
+  "start": "2022-01-03",
+  "end": "2022-12-30",
+  "stocks": 56,
+  "news": true,
+  "total_return": -0.077766,
+  "spy_return": -0.186464,
+  "summary": {
+   "total_return": -0.077766,
+   "spy_return": -0.186464,
+   "decisions": 78,
+   "decision_excess_5d": -0.000206,
+   "decision_excess_5d_t": -0.039209,
+   "decision_hit_rate_5d": 0.512821,
+   "buy_excess_5d": 0.005456,
+   "buy_excess_5d_t": 0.775877,
+   "sell_avoided_5d": -0.00506,
+   "sell_avoided_5d_t": -0.78523,
+   "short_avoided_5d": null,
+   "short_avoided_5d_t": null,
+   "cover_excess_5d": null,
+   "cover_excess_5d_t": null,
+   "decision_ic": 0.002489,
+   "decision_ic_t": 0.048981,
+   "holdings_ic": -0.003652,
+   "holdings_ic_t": -0.198721,
+   "alpha_annual": 0.016905,
+   "alpha_t": 0.361587,
+   "capm_alpha_annual": 0.017311,
+   "capm_alpha_t": 0.304762,
+   "beta_market": 0.597093,
+   "beta_size": -0.183055,
+   "beta_growth": -0.0018,
+   "beta_momentum": 0.099011,
+   "r2": 0.911682,
+   "exposure_return_annual": -0.102947,
+   "news_decision_share": 0.205128,
+   "news_entry_pnl": 1169.516886,
+   "long_contribution": -0.083095,
+   "short_contribution": 0.0,
+   "fees_contribution": -0.0,
+   "forced_fills": 0,
+   "best_trade_share": null,
+   "return_without_best_trade": -0.095952,
+   "concentrated": false
+  },
+  "findings": [
+   "Buys: over the five trading days from the fill, the stocks it bought beat SPY by 0.55% on average (36 buys, 58% of them ahead of SPY; t = 0.8, within noise).",
+   "Sells: over the five trading days from the fill, the stocks it sold beat SPY by 0.51%, so selling gave that up (42 sells; t = -0.8, within noise).",
+   "Decision IC: on the 13 days it traded, what it bought ranked against what it sold and left alone by a mean rank IC of 0.002 with the next five days' returns (IC IR 0.01, t = 0.0, within noise).",
+   "Holdings IC: the weights it held after each of 50 decision days had a mean rank IC of -0.004 with the next five days' returns (t = -0.2, within noise).",
+   "Factor exposures: market 0.60 (t 31.1), size -0.18 (t -5.4), growth -0.00 (t -0.0), momentum 0.10 (t 6.3); together they explain 91% of the daily variation (R²).",
+   "Of its -8.6% a year over T-bills (arithmetic mean): market -11.5%, momentum +0.7%, size +0.5%, growth +0.0%; the alpha left is +1.7% a year (t = 0.4, within noise).",
+   "Verdict: most of the loss is factor exposure (-10.3% a year, market above all); the alpha left is not significant.",
+   "P&L: -$7,787 in all, -$8,310 from 11 positions and +$523 of interest on idle cash.",
+   "By sector: Health Care made the most (+$1,356, 4 positions); Technology lost the most (-$5,048, 2 positions).",
+   "By stock: ABBV made the most (+$1,809, 1 position); GOOGL lost the most (-$3,141, 1 position).",
+   "By market regime of the previous close: risk-on 11 days -4.8% (SPY -5.1%); neutral 6 days -1.1% (SPY -3.3%); uncertain 162 days -12.6% (SPY -19.0%); risk-off 72 days +12.0% (SPY +9.5%).",
+   "News: 1 positions opened on news made +$1,170, the other 10 -$9,479; over the five days from the fill, news-triggered buys trailed SPY by 0.89% (t -0.5).",
+   "Concentration: the positions lost $8,310 in all; the best was ABBV bought 2022-02-02 and still open at the end, +$1,809. Had the best position made nothing, the run would have returned -9.6% instead of -7.8%."
+  ],
+  "decisions": {
+   "horizons": [
+    1,
+    5,
+    20
+   ],
+   "buys": {
+    "1d": {
+     "n": 36,
+     "mean": -0.000998,
+     "median": 0.002948,
+     "hit_rate": 0.583333,
+     "se": 0.005098,
+     "t": -0.195737,
+     "t_iid": -0.315979
+    },
+    "5d": {
+     "n": 36,
+     "mean": 0.005456,
+     "median": 0.006373,
+     "hit_rate": 0.583333,
+     "se": 0.007033,
+     "t": 0.775877,
+     "t_iid": 0.831318
+    },
+    "20d": {
+     "n": 36,
+     "mean": 0.019708,
+     "median": 0.016368,
+     "hit_rate": 0.638889,
+     "se": 0.011537,
+     "t": 1.708201,
+     "t_iid": 1.911857
+    }
+   },
+   "sells": {
+    "1d": {
+     "n": 42,
+     "mean": -0.002431,
+     "median": 0.001087,
+     "hit_rate": 0.547619,
+     "se": 0.002953,
+     "t": -0.823164,
+     "t_iid": -0.961386
+    },
+    "5d": {
+     "n": 42,
+     "mean": -0.00506,
+     "median": -0.004288,
+     "hit_rate": 0.452381,
+     "se": 0.006443,
+     "t": -0.78523,
+     "t_iid": -0.97362
+    },
+    "20d": {
+     "n": 42,
+     "mean": -0.005193,
+     "median": -0.013696,
+     "hit_rate": 0.428571,
+     "se": 0.009172,
+     "t": -0.56615,
+     "t_iid": -0.619678
+    }
+   },
+   "shorts": {
+    "1d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "5d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "20d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    }
+   },
+   "covers": {
+    "1d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "5d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "20d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    }
+   },
+   "forced": {
+    "1d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "5d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "20d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    }
+   },
+   "all": {
+    "1d": {
+     "n": 78,
+     "mean": -0.001769,
+     "median": 0.001553,
+     "hit_rate": 0.564103,
+     "se": 0.003648,
+     "t": -0.485059,
+     "t_iid": -0.89239
+    },
+    "5d": {
+     "n": 78,
+     "mean": -0.000206,
+     "median": 0.00063,
+     "hit_rate": 0.512821,
+     "se": 0.005256,
+     "t": -0.039209,
+     "t_iid": -0.04978
+    },
+    "20d": {
+     "n": 78,
+     "mean": 0.0063,
+     "median": 0.002363,
+     "hit_rate": 0.525641,
+     "se": 0.005236,
+     "t": 1.203248,
+     "t_iid": 0.945153
+    }
+   },
+   "by_trigger": {
+    "news": {
+     "buys": {
+      "n": 5,
+      "mean": -0.008911,
+      "median": 0.005614,
+      "hit_rate": 0.6,
+      "se": 0.019172,
+      "t": -0.464791,
+      "t_iid": -0.589213
+     },
+     "sells": {
+      "n": 11,
+      "mean": -0.001507,
+      "median": 0.006177,
+      "hit_rate": 0.545455,
+      "se": 0.008605,
+      "t": -0.175156,
+      "t_iid": -0.155089
+     },
+     "shorts": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "hit_rate": null,
+      "se": null,
+      "t": null,
+      "t_iid": null
+     },
+     "covers": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "hit_rate": null,
+      "se": null,
+      "t": null,
+      "t_iid": null
+     }
+    },
+    "other": {
+     "buys": {
+      "n": 31,
+      "mean": 0.007774,
+      "median": 0.007202,
+      "hit_rate": 0.580645,
+      "se": 0.007656,
+      "t": 1.015439,
+      "t_iid": 1.076382
+     },
+     "sells": {
+      "n": 31,
+      "mean": -0.00632,
+      "median": -0.005524,
+      "hit_rate": 0.419355,
+      "se": 0.007003,
+      "t": -0.902456,
+      "t_iid": -1.016864
+     },
+     "shorts": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "hit_rate": null,
+      "se": null,
+      "t": null,
+      "t_iid": null
+     },
+     "covers": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "hit_rate": null,
+      "se": null,
+      "t": null,
+      "t_iid": null
+     }
+    }
+   },
+   "counts": {
+    "news": {
+     "buys": 5,
+     "sells": 11,
+     "shorts": 0,
+     "covers": 0,
+     "forced": 0
+    },
+    "other": {
+     "buys": 31,
+     "sells": 31,
+     "shorts": 0,
+     "covers": 0,
+     "forced": 0
+    }
+   }
+  },
+  "ic": {
+   "horizon_days": 5,
+   "universe": 56,
+   "decision_days": "the policy's steps (policy_log.json)",
+   "decision": {
+    "score": "+1 bought or covered, -1 sold or shorted, 0 left alone, on each day it traded",
+    "days": 13,
+    "mean": 0.002489,
+    "std": 0.18325,
+    "ir": 0.013585,
+    "t": 0.048981,
+    "t_iid": 0.048981,
+    "positive_share": 0.384615
+   },
+   "holdings": {
+    "score": "the weights it held after each decision (0 for stocks not held, below 0 for shorts)",
+    "days": 50,
+    "mean": -0.003652,
+    "std": 0.129963,
+    "ir": -0.028103,
+    "t": -0.198721,
+    "t_iid": -0.198721,
+    "positive_share": 0.44
+   }
+  },
+  "factors": {
+   "days": 250,
+   "factors": {
+    "market": "Market (SPY - BIL)",
+    "size": "Size (IWM - SPY)",
+    "growth": "Growth (QQQ - SPY)",
+    "momentum": "Momentum (top - bottom third)"
+   },
+   "lags": 4,
+   "alpha_annual": 0.016905,
+   "alpha_t": 0.361587,
+   "exposures": {
+    "market": {
+     "beta": 0.597093,
+     "t": 31.140091
+    },
+    "size": {
+     "beta": -0.183055,
+     "t": -5.352309
+    },
+    "growth": {
+     "beta": -0.0018,
+     "t": -0.044688
+    },
+    "momentum": {
+     "beta": 0.099011,
+     "t": 6.290026
+    }
+   },
+   "r2": 0.911682,
+   "adj_r2": 0.91024,
+   "resid_vol_annual": 0.041821,
+   "factor_means_annual": {
+    "market": -0.192723,
+    "size": -0.025913,
+    "growth": -0.176471,
+    "momentum": 0.071357
+   },
+   "contributions_annual": {
+    "market": -0.115073,
+    "size": 0.004744,
+    "growth": 0.000318,
+    "momentum": 0.007065,
+    "alpha": 0.016905
+   },
+   "excess_return_annual": -0.086042,
+   "capm": {
+    "beta": 0.536278,
+    "beta_t": 32.49093,
+    "alpha_annual": 0.017311,
+    "alpha_t": 0.304762,
+    "r2": 0.870617
+   }
+  },
+  "mode": "long_only",
+  "pnl": {
+   "total": -7786.626285,
+   "reconciliation": {
+    "stocks": -8309.543142,
+    "stocks_long": -8309.543142,
+    "stocks_short": 0.0,
+    "tbill_etfs": 0.0,
+    "cash_interest": 522.916922,
+    "borrow_fees": -0.0,
+    "margin_interest": -0.0,
+    "other": -6.6e-05
+   },
+   "positions": 11,
+   "by_direction": [
+    {
+     "group": "long",
+     "pnl": -8309.543142,
+     "contribution": -0.083095,
+     "share": 1.0,
+     "trades": 11,
+     "win_rate": 0.454545,
+     "avg_pnl": -755.413013,
+     "still_open": 9,
+     "long_pnl": -8309.543142,
+     "short_pnl": 0.0,
+     "long_trades": 11,
+     "short_trades": 0
+    }
+   ],
+   "account": {
+    "mode": "long_only",
+    "equity_error": 8.8e-05
+   },
+   "by_holding_period": [
+    {
+     "group": "61+ days",
+     "pnl": -8309.543142,
+     "contribution": -0.083095,
+     "share": 1.0,
+     "trades": 11,
+     "win_rate": 0.454545,
+     "avg_pnl": -755.413013,
+     "still_open": 9,
+     "long_pnl": -8309.543142,
+     "short_pnl": 0.0,
+     "long_trades": 11,
+     "short_trades": 0
+    }
+   ],
+   "by_regime": [
+    {
+     "group": "RISK_ON",
+     "label": "risk-on",
+     "days": 11,
+     "share_of_days": 0.043825,
+     "pnl": -4868.644516,
+     "contribution": -0.048686,
+     "share": 0.625257,
+     "return": -0.048023,
+     "spy_return": -0.051243,
+     "avg_exposure": 0.64654
+    },
+    {
+     "group": "NEUTRAL",
+     "label": "neutral",
+     "days": 6,
+     "share_of_days": 0.023904,
+     "pnl": -1041.35245,
+     "contribution": -0.010414,
+     "share": 0.133736,
+     "return": -0.011039,
+     "spy_return": -0.033377,
+     "avg_exposure": 0.581007
+    },
+    {
+     "group": "UNCERTAIN",
+     "label": "uncertain",
+     "days": 162,
+     "share_of_days": 0.645418,
+     "pnl": -12394.02965,
+     "contribution": -0.12394,
+     "share": 1.591707,
+     "return": -0.125754,
+     "spy_return": -0.190063,
+     "avg_exposure": 0.646763
+    },
+    {
+     "group": "RISK_OFF",
+     "label": "risk-off",
+     "days": 72,
+     "share_of_days": 0.286853,
+     "pnl": 10517.400331,
+     "contribution": 0.105174,
+     "share": -1.350701,
+     "return": 0.120353,
+     "spy_return": 0.09525,
+     "avg_exposure": 0.684909
+    }
+   ],
+   "by_trigger": {
+    "entry": [
+     {
+      "group": "news",
+      "pnl": 1169.516886,
+      "contribution": 0.011695,
+      "share": -0.140744,
+      "trades": 1,
+      "win_rate": 1.0,
+      "avg_pnl": 1169.516886,
+      "still_open": 1,
+      "long_pnl": 1169.516886,
+      "short_pnl": 0.0,
+      "long_trades": 1,
+      "short_trades": 0
+     },
+     {
+      "group": "other",
+      "pnl": -9479.060027,
+      "contribution": -0.094791,
+      "share": 1.140744,
+      "trades": 10,
+      "win_rate": 0.4,
+      "avg_pnl": -947.906003,
+      "still_open": 8,
+      "long_pnl": -9479.060027,
+      "short_pnl": 0.0,
+      "long_trades": 10,
+      "short_trades": 0
+     }
+    ],
+    "exit": [
+     {
+      "group": "other",
+      "pnl": -3994.06111,
+      "contribution": -0.039941,
+      "share": 0.48066,
+      "trades": 2,
+      "win_rate": 0.0,
+      "avg_pnl": -1997.030555,
+      "still_open": 0,
+      "long_pnl": -3994.06111,
+      "short_pnl": 0.0,
+      "long_trades": 2,
+      "short_trades": 0
+     },
+     {
+      "group": "still open",
+      "pnl": -4315.482032,
+      "contribution": -0.043155,
+      "share": 0.51934,
+      "trades": 9,
+      "win_rate": 0.555556,
+      "avg_pnl": -479.498004,
+      "still_open": 9,
+      "long_pnl": -4315.482032,
+      "short_pnl": 0.0,
+      "long_trades": 9,
+      "short_trades": 0
+     }
+    ]
+   },
+   "by_sector": [
+    {
+     "group": "Health Care",
+     "pnl": 1355.613793,
+     "contribution": 0.013556,
+     "share": -0.163139,
+     "trades": 4,
+     "win_rate": 0.75,
+     "avg_pnl": 338.903448,
+     "still_open": 3,
+     "long_pnl": 1355.613793,
+     "short_pnl": 0.0,
+     "long_trades": 4,
+     "short_trades": 0
+    },
+    {
+     "group": "Energy",
+     "pnl": 1138.899304,
+     "contribution": 0.011389,
+     "share": -0.137059,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_pnl": 1138.899304,
+     "still_open": 1,
+     "long_pnl": 1138.899304,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "Financials",
+     "pnl": 429.268568,
+     "contribution": 0.004293,
+     "share": -0.05166,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_pnl": 429.268568,
+     "still_open": 1,
+     "long_pnl": 429.268568,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "Consumer Staples",
+     "pnl": -1798.767338,
+     "contribution": -0.017988,
+     "share": 0.21647,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_pnl": -1798.767338,
+     "still_open": 1,
+     "long_pnl": -1798.767338,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "Communication Services",
+     "pnl": -3141.063971,
+     "contribution": -0.031411,
+     "share": 0.378007,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_pnl": -3141.063971,
+     "still_open": 1,
+     "long_pnl": -3141.063971,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "Technology",
+     "pnl": -5047.756266,
+     "contribution": -0.050478,
+     "share": 0.607465,
+     "trades": 2,
+     "win_rate": 0.0,
+     "avg_pnl": -2523.878133,
+     "still_open": 2,
+     "long_pnl": -5047.756266,
+     "short_pnl": 0.0,
+     "long_trades": 2,
+     "short_trades": 0
+    }
+   ],
+   "by_stock": [
+    {
+     "group": "ABBV",
+     "pnl": 1808.598199,
+     "contribution": 0.018086,
+     "share": -0.217653,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_pnl": 1808.598199,
+     "still_open": 1,
+     "long_pnl": 1808.598199,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "MRK",
+     "pnl": 1169.516886,
+     "contribution": 0.011695,
+     "share": -0.140744,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_pnl": 1169.516886,
+     "still_open": 1,
+     "long_pnl": 1169.516886,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "CVX",
+     "pnl": 1138.899304,
+     "contribution": 0.011389,
+     "share": -0.137059,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_pnl": 1138.899304,
+     "still_open": 1,
+     "long_pnl": 1138.899304,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "AAPL",
+     "pnl": -2602.342398,
+     "contribution": -0.026023,
+     "share": 0.313175,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_pnl": -2602.342398,
+     "still_open": 1,
+     "long_pnl": -2602.342398,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "ISRG",
+     "pnl": -2748.323878,
+     "contribution": -0.027483,
+     "share": 0.330743,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_pnl": -2748.323878,
+     "still_open": 0,
+     "long_pnl": -2748.323878,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "GOOGL",
+     "pnl": -3141.063971,
+     "contribution": -0.031411,
+     "share": 0.378007,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_pnl": -3141.063971,
+     "still_open": 1,
+     "long_pnl": -3141.063971,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    }
+   ],
+   "best_trades": [
+    {
+     "symbol": "ABBV",
+     "direction": "long",
+     "sector": "Health Care",
+     "entry": "2022-02-02",
+     "exit": null,
+     "holding_days": 229,
+     "pnl": 1808.598199,
+     "return": 0.171399,
+     "open": true,
+     "entry_reason": "Add a relatively strong, defensive healthcare name with positive intermediate momentum.",
+     "exit_reason": null
+    },
+    {
+     "symbol": "MRK",
+     "direction": "long",
+     "sector": "Health Care",
+     "entry": "2022-09-15",
+     "exit": null,
+     "holding_days": 74,
+     "pnl": 1169.516886,
+     "return": 0.186367,
+     "open": true,
+     "entry_reason": "Add defensive healthcare exposure with positive regulatory and analyst signals.",
+     "exit_reason": null
+    },
+    {
+     "symbol": "CVX",
+     "direction": "long",
+     "sector": "Energy",
+     "entry": "2022-02-24",
+     "exit": null,
+     "holding_days": 214,
+     "pnl": 1138.899304,
+     "return": 0.175416,
+     "open": true,
+     "entry_reason": "Add limited energy exposure as a relative-strength and inflation hedge.",
+     "exit_reason": null
+    }
+   ],
+   "worst_trades": [
+    {
+     "symbol": "GOOGL",
+     "direction": "long",
+     "sector": "Communication Services",
+     "entry": "2022-01-04",
+     "exit": null,
+     "holding_days": 249,
+     "pnl": -3141.063971,
+     "return": -0.199282,
+     "open": true,
+     "entry_reason": "Positive long-term trend and short-term oversold condition; avoids chasing today's strength.",
+     "exit_reason": null
+    },
+    {
+     "symbol": "ISRG",
+     "direction": "long",
+     "sector": "Health Care",
+     "entry": "2022-01-04",
+     "exit": "2022-06-28",
+     "holding_days": 120,
+     "pnl": -2748.323878,
+     "return": -0.282585,
+     "open": false,
+     "entry_reason": "Positive medium-term momentum with a modest short-term reset.",
+     "exit_reason": "Exit weak long-term trend position in an uncertain, risk-off regime."
+    },
+    {
+     "symbol": "AAPL",
+     "direction": "long",
+     "sector": "Technology",
+     "entry": "2022-01-04",
+     "exit": null,
+     "holding_days": 249,
+     "pnl": -2602.342398,
+     "return": -0.213596,
+     "open": true,
+     "entry_reason": "Strong uptrend and near-high breakout in risk-on market; size modestly due to very high short-term RSI.",
+     "exit_reason": null
+    }
+   ],
+   "concentration": {
+    "trades": 11,
+    "best_trade": {
+     "symbol": "ABBV",
+     "direction": "long",
+     "sector": "Health Care",
+     "entry": "2022-02-02",
+     "exit": null,
+     "holding_days": 229,
+     "pnl": 1808.598199,
+     "return": 0.171399,
+     "open": true,
+     "entry_reason": "Add a relatively strong, defensive healthcare name with positive intermediate momentum.",
+     "exit_reason": null
+    },
+    "best_trade_share": null,
+    "top2_share": null,
+    "best_trade_share_of_gains": 0.318858,
+    "top2_share_of_gains": 0.525046,
+    "best_stock": "ABBV",
+    "best_stock_share": null,
+    "return": -0.077866,
+    "return_without_best_trade": -0.095952,
+    "return_without_top2": -0.107647,
+    "concentrated": false
+   }
+  }
+ },
+ "memory": {
+  "score": -0.01333333333333342,
+  "ci95": [
+   -0.15411434262961507,
+   0.1311767792882845
+  ],
+  "verdict": "inconclusive",
+  "why": "too few pairs to tell: AUC gap -0.013 before the cutoff and +0.039 after it (the control), difference -0.053, 95% CI [-0.229, +0.126]",
+  "beyond_control": -0.05253333333333343,
+  "beyond_control_ci95": [
+   -0.22930225587023276,
+   0.12641406209681835
+  ],
+  "measured_on": null,
+  "probe": "riskaware.research.memory.memory_probe: 100 named/blind pairs and 50 recall questions per period, seed 0, temperature 0, with the model's cutoff; score = AUC gap named minus blind on the points before the cutoff"
+ },
+ "usage": {
+  "calls": 50,
+  "input_tokens": 594932,
+  "output_tokens": 4931,
+  "failed": 0,
+  "list_price_usd": 0.1249
+ },
+ "steps": 50,
+ "submitted": "2026-11-14",
+ "submitter": "Risk-Aware Trading Agents maintainers",
+ "notes": null,
+ "replies": [
+  {
+   "orders": [
+    {
+     "symbol": "AAPL",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "JNJ",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "MSFT",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "UNP",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "COST",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "ISRG",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "ISRG",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "COST",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "AAPL",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "target",
+     "weight": 0.12,
+     "fraction": 0
+    },
+    {
+     "symbol": "ABBV",
+     "action": "buy",
+     "weight": 0.08,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "ABBV",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "target",
+     "weight": 0.14,
+     "fraction": 0
+    },
+    {
+     "symbol": "JNJ",
+     "action": "target",
+     "weight": 0.12,
+     "fraction": 0
+    },
+    {
+     "symbol": "AAPL",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "MSFT",
+     "action": "target",
+     "weight": 0.07,
+     "fraction": 0
+    },
+    {
+     "symbol": "COST",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "ISRG",
+     "action": "target",
+     "weight": 0.03,
+     "fraction": 0
+    },
+    {
+     "symbol": "UNP",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "CVX",
+     "action": "buy",
+     "weight": 0.05,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "CVX",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "ABBV",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.2
+    },
+    {
+     "symbol": "V",
+     "action": "buy",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "PG",
+     "action": "buy",
+     "weight": 0.06,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "AAPL",
+     "action": "target",
+     "weight": 0.06,
+     "fraction": 0
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "MSFT",
+     "action": "target",
+     "weight": 0.06,
+     "fraction": 0
+    },
+    {
+     "symbol": "ISRG",
+     "action": "target",
+     "weight": 0.02,
+     "fraction": 0
+    },
+    {
+     "symbol": "UNP",
+     "action": "target",
+     "weight": 0.07,
+     "fraction": 0
+    },
+    {
+     "symbol": "JNJ",
+     "action": "target",
+     "weight": 0.14,
+     "fraction": 0
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "target",
+     "weight": 0.12,
+     "fraction": 0
+    },
+    {
+     "symbol": "ABBV",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "CVX",
+     "action": "target",
+     "weight": 0.04,
+     "fraction": 0
+    },
+    {
+     "symbol": "COST",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "UNP",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "ISRG",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "COST",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "AAPL",
+     "action": "target",
+     "weight": 0.04,
+     "fraction": 0
+    },
+    {
+     "symbol": "MSFT",
+     "action": "target",
+     "weight": 0.045,
+     "fraction": 0
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "target",
+     "weight": 0.13,
+     "fraction": 0
+    },
+    {
+     "symbol": "JNJ",
+     "action": "target",
+     "weight": 0.15,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "CVX",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "COST",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "AAPL",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "JNJ",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "ABBV",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "ISRG",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "COST",
+     "action": "target",
+     "weight": 0.06,
+     "fraction": 0
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "target",
+     "weight": 0.06,
+     "fraction": 0
+    },
+    {
+     "symbol": "MSFT",
+     "action": "target",
+     "weight": 0.06,
+     "fraction": 0
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "target",
+     "weight": 0.12,
+     "fraction": 0
+    },
+    {
+     "symbol": "CVX",
+     "action": "target",
+     "weight": 0.03,
+     "fraction": 0
+    },
+    {
+     "symbol": "UNP",
+     "action": "target",
+     "weight": 0.03,
+     "fraction": 0
+    },
+    {
+     "symbol": "AAPL",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "JNJ",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "AAPL",
+     "action": "target",
+     "weight": 0.07,
+     "fraction": 0
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "target",
+     "weight": 0.07,
+     "fraction": 0
+    },
+    {
+     "symbol": "MSFT",
+     "action": "target",
+     "weight": 0.07,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "GOOGL",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "UNP",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "MSFT",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "COST",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "JNJ",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "MRK",
+     "action": "buy",
+     "weight": 0.07,
+     "fraction": 0
+    },
+    {
+     "symbol": "NEE",
+     "action": "buy",
+     "weight": 0.06,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "CVX",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "MRK",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "UNP",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "MSFT",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "JNJ",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "ABBV",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "CVX",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "MRK",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "target",
+     "weight": 0.06,
+     "fraction": 0
+    },
+    {
+     "symbol": "MSFT",
+     "action": "target",
+     "weight": 0.06,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "ABBV",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.2
+    },
+    {
+     "symbol": "JNJ",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.2
+    },
+    {
+     "symbol": "MRK",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.2
+    },
+    {
+     "symbol": "MSFT",
+     "action": "target",
+     "weight": 0.07,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  }
+ ]
+}

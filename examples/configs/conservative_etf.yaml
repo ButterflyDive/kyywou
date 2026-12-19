@@ -1,0 +1,9 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Conservative, ETF-only, built-in paper account / 保守档、只买 ETF、内置模拟盘
+profile: conservative
+universe:
+  preset: etf
+broker:
+  name: paper
+news:
+  enabled: false

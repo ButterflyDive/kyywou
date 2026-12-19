@@ -1,0 +1,11 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Alpaca paper trading, balanced profile / Alpaca 模拟盘、平衡档
+profile: balanced
+broker:
+  name: alpaca
+  options: {paper: true}
+execution:
+  mode: paper
+  run_time: "15:40"
+universe:
+  preset: megacap

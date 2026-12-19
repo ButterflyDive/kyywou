@@ -1,0 +1,2134 @@
+{
+ "bench": "rta-bench-1",
+ "task": "2020-blind",
+ "seed": 0,
+ "model": {
+  "name": "gpt-5.6-luna",
+  "provider": "OpenAI",
+  "access": "OpenAI-compatible gateway, reasoning_effort none, JSON mode",
+  "training_cutoff": "2026-02-16",
+  "open_weights": false,
+  "parameters": null,
+  "call": {
+   "provider": "openai",
+   "model": "gpt-5.6-luna",
+   "reasoning_effort": "none",
+   "temperature": 0.2,
+   "max_tokens": 2000,
+   "json_mode": true,
+   "api_seed": 0,
+   "system_prompt_sha256": "0aa00937be0942da26653df3a645bce43153b5ef86761e36b962bb8ee3e4a352"
+  }
+ },
+ "contamination": "may_remember",
+ "settings": {
+  "universe": "megacap",
+  "decide_every": 5,
+  "max_positions": 10,
+  "position_size": null,
+  "news": true,
+  "max_news": 3,
+  "execution": "plain",
+  "cash": 100000.0,
+  "slippage_bps": 5.0,
+  "commission_per_share": 0.0,
+  "costs": "realistic",
+  "mode": "long_only",
+  "period": "2020",
+  "blind": true,
+  "start": "2020-01-02",
+  "end": "2020-12-31"
+ },
+ "data": {
+  "version": "2020-12-31",
+  "prices_sha256": "5b151a2375efe4f0ce2da966e3976c67504f063df717b162f716fc484801a2e1",
+  "news_sha256": "2c5d1c4935b59f135357db4733815cf8d3f2991e9a787a6285908cf632cf72df"
+ },
+ "record": {
+  "run_id": "20261114-013151-rtabench-e9-luna-gpt-5-6-luna-blind-2020-2020-news-realistic",
+  "riskaware": {
+   "version": "0.7.2",
+   "git_commit": "6cb7146b71cf"
+  },
+  "created_utc": "2026-11-14T07:38:12+00:00",
+  "files_sha256": {
+   "manifest.json": "a6c59eea753548d93fbe6d660f6fdb5448437470eaa71ddf88c07de974b3329e",
+   "metrics.json": "bfe938c8a1e509706e6c33bcee8d73206d451071fea0e68595ef06b433094af8",
+   "equity.csv": "de9cccfcfea5dd19d4bcfc8f25c89cdcd5cab634a748b4b531e8a9a448573520",
+   "trades.csv": "f43f4d3671b33cdd2dc7904bc46b31df8e33b4410cc17ea1c9e80bce342c97d3",
+   "decisions.csv": "3ddb8ad866e0fd39d9e9375f9d75900aec23584cd3b2bda97a00706478531776",
+   "policy_log.json": "08f1dd57655dcee837fceaeba10cf42e215791b84feae0d9ad447a44d41d0c05"
+  },
+  "replies_sha256": "c3e9c9a6f08a60e3a61c33412572970c21a6d94ae25cd4079e1f8b998cb30833",
+  "observations_sha256": "076d5525947c78a73e81e22aa69e9050c4d71e99311c3cd5555f99973636e264",
+  "costs_seen_by_model": "realistic",
+  "rescored_from": null
+ },
+ "look_ahead_check": "pass",
+ "metrics": {
+  "total_return": 0.061234,
+  "cagr": 0.061451,
+  "volatility": 0.102213,
+  "sharpe": 0.597034,
+  "sortino": 0.6331,
+  "max_drawdown": -0.087544,
+  "calmar": 0.701946,
+  "win_rate": 0.630435,
+  "profit_factor": 1.418896,
+  "round_trips": 92.0,
+  "avg_holding_days": 25.681918,
+  "turnover": 3.596365,
+  "avg_exposure": 0.398401,
+  "trades": 134.0,
+  "excess_vs_equal_weight": -0.339468,
+  "excess_vs_spy": -0.111118
+ },
+ "vs_spy": {
+  "beta": 0.166919,
+  "alpha_annual": 0.02569,
+  "excess_return_annual": -0.150664,
+  "information_ratio": -0.516571,
+  "t_stat_excess": -0.516571,
+  "sharpe_ci95_low": -1.448109,
+  "sharpe_ci95_high": 2.666102,
+  "p_sharpe_above_spy": 0.4425,
+  "days": 252.0
+ },
+ "anchors": {
+  "spy": {
+   "total_return": 0.172352,
+   "sharpe": 0.63404,
+   "max_drawdown": -0.337172
+  },
+  "equal_weight": {
+   "total_return": 0.400702,
+   "sharpe": 1.125525,
+   "max_drawdown": -0.325267
+  }
+ },
+ "after_cutoff": null,
+ "analysis": {
+  "run_id": "20261114-013151-rtabench-e9-luna-gpt-5-6-luna-blind-2020-2020-news-realistic",
+  "strategy": "rtabench_e9_luna-gpt-5.6-luna-blind-2020-s0",
+  "kind": "policy",
+  "period": "2020",
+  "start": "2020-01-02",
+  "end": "2020-12-31",
+  "stocks": 56,
+  "news": true,
+  "total_return": 0.061234,
+  "spy_return": 0.172352,
+  "summary": {
+   "total_return": 0.061234,
+   "spy_return": 0.172352,
+   "decisions": 130,
+   "decision_excess_5d": 0.000151,
+   "decision_excess_5d_t": 0.053848,
+   "decision_hit_rate_5d": 0.538462,
+   "buy_excess_5d": -0.000741,
+   "buy_excess_5d_t": -0.145552,
+   "sell_avoided_5d": 0.000577,
+   "sell_avoided_5d_t": 0.150966,
+   "short_avoided_5d": null,
+   "short_avoided_5d_t": null,
+   "cover_excess_5d": null,
+   "cover_excess_5d_t": null,
+   "decision_ic": 0.004751,
+   "decision_ic_t": 0.182671,
+   "holdings_ic": -0.008187,
+   "holdings_ic_t": -0.34721,
+   "alpha_annual": -0.015339,
+   "alpha_t": -0.18509,
+   "capm_alpha_annual": 0.02569,
+   "capm_alpha_t": 0.298664,
+   "beta_market": 0.173922,
+   "beta_size": -0.043812,
+   "beta_growth": 0.205354,
+   "beta_momentum": -0.022041,
+   "r2": 0.363639,
+   "exposure_return_annual": 0.076364,
+   "news_decision_share": 0.208955,
+   "news_entry_pnl": 206.410362,
+   "long_contribution": 0.059838,
+   "short_contribution": 0.0,
+   "fees_contribution": -0.0,
+   "forced_fills": 0,
+   "best_trade_share": 0.316723,
+   "return_without_best_trade": 0.04263,
+   "concentrated": true
+  },
+  "findings": [
+   "Buys: over the five trading days from the fill, the stocks it bought trailed SPY by 0.07% on average (42 buys, 48% of them ahead of SPY; t = -0.1, within noise).",
+   "Sells: over the five trading days from the fill, the stocks it sold lagged SPY by 0.06%, so selling avoided that (88 sells; t = 0.2, within noise).",
+   "Decision IC: on the 25 days it traded, what it bought ranked against what it sold and left alone by a mean rank IC of 0.005 with the next five days' returns (IC IR 0.04, t = 0.2, within noise).",
+   "Holdings IC: the weights it held after each of 40 decision days had a mean rank IC of -0.008 with the next five days' returns (t = -0.3, within noise).",
+   "Factor exposures: market 0.17 (t 3.3), size -0.04 (t -1.1), growth 0.21 (t 2.8), momentum -0.02 (t -0.7); together they explain 36% of the daily variation (R²).",
+   "Of its +6.1% a year over T-bills (arithmetic mean): growth +4.7%, market +3.7%, momentum -0.5%, size -0.2%; the alpha left is -1.5% a year (t = -0.2, within noise).",
+   "Verdict: most of the return is factor exposure (+7.6% a year, growth above all); the alpha left is not significant.",
+   "P&L: +$6,158 in all, +$5,984 from 39 positions and +$174 of interest on idle cash.",
+   "By holding period: 61+ days made the most (+$8,394, 9 positions); 11-20 days lost the most (-$1,545, 3 positions).",
+   "By sector: Technology made the most (+$3,459, 10 positions); Consumer Discretionary lost the most (-$1,006, 2 positions).",
+   "By stock: TMO made the most (+$1,895, 1 position); CRM lost the most (-$881, 1 position).",
+   "By market regime of the previous close: risk-on 26 days -2.1% (SPY -4.3%); uncertain 142 days +1.7% (SPY +14.2%); risk-off 85 days +6.7% (SPY +7.2%).",
+   "News: 13 positions opened on news made +$206, the other 26 +$5,777; 9 positions closed on news made -$1,793; over the five days from the fill, news-triggered buys beat SPY by 0.73% (t 0.9).",
+   "Concentration: the gains are spread out (the best two positions made 30% of them) but winners and losers nearly cancel, so the best two made 60% of the net P&L; the best was TMO bought 2020-05-28 and sold 2020-11-09, +$1,895. Had the best position made nothing, the run would have returned +4.3% instead of +6.2%."
+  ],
+  "decisions": {
+   "horizons": [
+    1,
+    5,
+    20
+   ],
+   "buys": {
+    "1d": {
+     "n": 42,
+     "mean": 0.002209,
+     "median": 0.00232,
+     "hit_rate": 0.547619,
+     "se": 0.00209,
+     "t": 1.05682,
+     "t_iid": 1.336831
+    },
+    "5d": {
+     "n": 42,
+     "mean": -0.000741,
+     "median": -0.001865,
+     "hit_rate": 0.47619,
+     "se": 0.005092,
+     "t": -0.145552,
+     "t_iid": -0.148226
+    },
+    "20d": {
+     "n": 42,
+     "mean": 0.007939,
+     "median": 0.007401,
+     "hit_rate": 0.52381,
+     "se": 0.011922,
+     "t": 0.665965,
+     "t_iid": 0.831369
+    }
+   },
+   "sells": {
+    "1d": {
+     "n": 92,
+     "mean": 0.001655,
+     "median": 0.002563,
+     "hit_rate": 0.554348,
+     "se": 0.001553,
+     "t": 1.065709,
+     "t_iid": 1.107406
+    },
+    "5d": {
+     "n": 88,
+     "mean": 0.000577,
+     "median": 0.005912,
+     "hit_rate": 0.568182,
+     "se": 0.003822,
+     "t": 0.150966,
+     "t_iid": 0.141545
+    },
+    "20d": {
+     "n": 83,
+     "mean": 0.00733,
+     "median": 0.005213,
+     "hit_rate": 0.518072,
+     "se": 0.008045,
+     "t": 0.911204,
+     "t_iid": 1.032871
+    }
+   },
+   "shorts": {
+    "1d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "5d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "20d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    }
+   },
+   "covers": {
+    "1d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "5d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "20d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    }
+   },
+   "forced": {
+    "1d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "5d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "20d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    }
+   },
+   "all": {
+    "1d": {
+     "n": 134,
+     "mean": 0.001829,
+     "median": 0.00232,
+     "hit_rate": 0.552239,
+     "se": 0.001183,
+     "t": 1.545753,
+     "t_iid": 1.595527
+    },
+    "5d": {
+     "n": 130,
+     "mean": 0.000151,
+     "median": 0.002674,
+     "hit_rate": 0.538462,
+     "se": 0.002807,
+     "t": 0.053848,
+     "t_iid": 0.047423
+    },
+    "20d": {
+     "n": 125,
+     "mean": 0.007535,
+     "median": 0.005213,
+     "hit_rate": 0.52,
+     "se": 0.006257,
+     "t": 1.204264,
+     "t_iid": 1.326857
+    }
+   },
+   "by_trigger": {
+    "news": {
+     "buys": {
+      "n": 14,
+      "mean": 0.007293,
+      "median": -0.001865,
+      "hit_rate": 0.428571,
+      "se": 0.008147,
+      "t": 0.895181,
+      "t_iid": 0.790909
+     },
+     "sells": {
+      "n": 14,
+      "mean": 0.001885,
+      "median": 0.010808,
+      "hit_rate": 0.571429,
+      "se": 0.010587,
+      "t": 0.178049,
+      "t_iid": 0.193803
+     },
+     "shorts": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "hit_rate": null,
+      "se": null,
+      "t": null,
+      "t_iid": null
+     },
+     "covers": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "hit_rate": null,
+      "se": null,
+      "t": null,
+      "t_iid": null
+     }
+    },
+    "other": {
+     "buys": {
+      "n": 28,
+      "mean": -0.004758,
+      "median": -0.001778,
+      "hit_rate": 0.5,
+      "se": 0.005988,
+      "t": -0.794615,
+      "t_iid": -0.808007
+     },
+     "sells": {
+      "n": 74,
+      "mean": 0.00033,
+      "median": 0.005017,
+      "hit_rate": 0.567568,
+      "se": 0.004331,
+      "t": 0.076085,
+      "t_iid": 0.073034
+     },
+     "shorts": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "hit_rate": null,
+      "se": null,
+      "t": null,
+      "t_iid": null
+     },
+     "covers": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "hit_rate": null,
+      "se": null,
+      "t": null,
+      "t_iid": null
+     }
+    }
+   },
+   "counts": {
+    "news": {
+     "buys": 14,
+     "sells": 14,
+     "shorts": 0,
+     "covers": 0,
+     "forced": 0
+    },
+    "other": {
+     "buys": 28,
+     "sells": 78,
+     "shorts": 0,
+     "covers": 0,
+     "forced": 0
+    }
+   }
+  },
+  "ic": {
+   "horizon_days": 5,
+   "universe": 56,
+   "decision_days": "the policy's steps (policy_log.json)",
+   "decision": {
+    "score": "+1 bought or covered, -1 sold or shorted, 0 left alone, on each day it traded",
+    "days": 25,
+    "mean": 0.004751,
+    "std": 0.13005,
+    "ir": 0.036534,
+    "t": 0.182671,
+    "t_iid": 0.182671,
+    "positive_share": 0.6
+   },
+   "holdings": {
+    "score": "the weights it held after each decision (0 for stocks not held, below 0 for shorts)",
+    "days": 40,
+    "mean": -0.008187,
+    "std": 0.149121,
+    "ir": -0.054899,
+    "t": -0.34721,
+    "t_iid": -0.34721,
+    "positive_share": 0.475
+   }
+  },
+  "factors": {
+   "days": 252,
+   "factors": {
+    "market": "Market (SPY - BIL)",
+    "size": "Size (IWM - SPY)",
+    "growth": "Growth (QQQ - SPY)",
+    "momentum": "Momentum (top - bottom third)"
+   },
+   "lags": 4,
+   "alpha_annual": -0.015339,
+   "alpha_t": -0.18509,
+   "exposures": {
+    "market": {
+     "beta": 0.173922,
+     "t": 3.314543
+    },
+    "size": {
+     "beta": -0.043812,
+     "t": -1.143206
+    },
+    "growth": {
+     "beta": 0.205354,
+     "t": 2.846425
+    },
+    "momentum": {
+     "beta": -0.022041,
+     "t": -0.696588
+    }
+   },
+   "r2": 0.363639,
+   "adj_r2": 0.353334,
+   "resid_vol_annual": 0.082365,
+   "factor_means_annual": {
+    "market": 0.211688,
+    "size": 0.049945,
+    "growth": 0.227137,
+    "momentum": 0.22272
+   },
+   "contributions_annual": {
+    "market": 0.036817,
+    "size": -0.002188,
+    "growth": 0.046644,
+    "momentum": -0.004909,
+    "alpha": -0.015339
+   },
+   "excess_return_annual": 0.061024,
+   "capm": {
+    "beta": 0.166919,
+    "beta_t": 3.296492,
+    "alpha_annual": 0.02569,
+    "alpha_t": 0.298664,
+    "r2": 0.29732
+   }
+  },
+  "mode": "long_only",
+  "pnl": {
+   "total": 6158.247765,
+   "reconciliation": {
+    "stocks": 5983.820072,
+    "stocks_long": 5983.820072,
+    "stocks_short": 0.0,
+    "tbill_etfs": 0.0,
+    "cash_interest": 174.427304,
+    "borrow_fees": -0.0,
+    "margin_interest": -0.0,
+    "other": 0.00039
+   },
+   "positions": 39,
+   "by_direction": [
+    {
+     "group": "long",
+     "pnl": 5983.820072,
+     "contribution": 0.059838,
+     "share": 1.0,
+     "trades": 39,
+     "win_rate": 0.461538,
+     "avg_pnl": 153.431284,
+     "still_open": 10,
+     "long_pnl": 5983.820072,
+     "short_pnl": 0.0,
+     "long_trades": 39,
+     "short_trades": 0
+    }
+   ],
+   "account": {
+    "mode": "long_only",
+    "equity_error": 0.000422
+   },
+   "by_holding_period": [
+    {
+     "group": "3-5 days",
+     "pnl": -386.350728,
+     "contribution": -0.003864,
+     "share": -0.064566,
+     "trades": 10,
+     "win_rate": 0.2,
+     "avg_pnl": -38.635073,
+     "still_open": 0,
+     "long_pnl": -386.350728,
+     "short_pnl": 0.0,
+     "long_trades": 10,
+     "short_trades": 0
+    },
+    {
+     "group": "6-10 days",
+     "pnl": -1207.574534,
+     "contribution": -0.012076,
+     "share": -0.201807,
+     "trades": 2,
+     "win_rate": 0.0,
+     "avg_pnl": -603.787267,
+     "still_open": 0,
+     "long_pnl": -1207.574534,
+     "short_pnl": 0.0,
+     "long_trades": 2,
+     "short_trades": 0
+    },
+    {
+     "group": "11-20 days",
+     "pnl": -1544.919039,
+     "contribution": -0.015449,
+     "share": -0.258183,
+     "trades": 3,
+     "win_rate": 0.0,
+     "avg_pnl": -514.973013,
+     "still_open": 0,
+     "long_pnl": -1544.919039,
+     "short_pnl": 0.0,
+     "long_trades": 3,
+     "short_trades": 0
+    },
+    {
+     "group": "21-60 days",
+     "pnl": 728.424393,
+     "contribution": 0.007284,
+     "share": 0.121732,
+     "trades": 15,
+     "win_rate": 0.533333,
+     "avg_pnl": 48.561626,
+     "still_open": 3,
+     "long_pnl": 728.424393,
+     "short_pnl": 0.0,
+     "long_trades": 15,
+     "short_trades": 0
+    },
+    {
+     "group": "61+ days",
+     "pnl": 8394.23998,
+     "contribution": 0.083942,
+     "share": 1.402823,
+     "trades": 9,
+     "win_rate": 0.888889,
+     "avg_pnl": 932.693331,
+     "still_open": 7,
+     "long_pnl": 8394.23998,
+     "short_pnl": 0.0,
+     "long_trades": 9,
+     "short_trades": 0
+    }
+   ],
+   "by_regime": [
+    {
+     "group": "RISK_ON",
+     "label": "risk-on",
+     "days": 26,
+     "share_of_days": 0.102767,
+     "pnl": -2180.209486,
+     "contribution": -0.021802,
+     "share": -0.354031,
+     "return": -0.021436,
+     "spy_return": -0.042662,
+     "avg_exposure": 0.753942
+    },
+    {
+     "group": "UNCERTAIN",
+     "label": "uncertain",
+     "days": 142,
+     "share_of_days": 0.561265,
+     "pnl": 1948.501977,
+     "contribution": 0.019485,
+     "share": 0.316405,
+     "return": 0.01665,
+     "spy_return": 0.142137,
+     "avg_exposure": 0.438578
+    },
+    {
+     "group": "RISK_OFF",
+     "label": "risk-off",
+     "days": 85,
+     "share_of_days": 0.335968,
+     "pnl": 6389.955274,
+     "contribution": 0.0639,
+     "share": 1.037626,
+     "return": 0.06707,
+     "spy_return": 0.072198,
+     "avg_exposure": 0.220739
+    }
+   ],
+   "by_trigger": {
+    "entry": [
+     {
+      "group": "news",
+      "pnl": 206.410362,
+      "contribution": 0.002064,
+      "share": 0.034495,
+      "trades": 13,
+      "win_rate": 0.384615,
+      "avg_pnl": 15.87772,
+      "still_open": 3,
+      "long_pnl": 206.410362,
+      "short_pnl": 0.0,
+      "long_trades": 13,
+      "short_trades": 0
+     },
+     {
+      "group": "other",
+      "pnl": 5777.40971,
+      "contribution": 0.057774,
+      "share": 0.965505,
+      "trades": 26,
+      "win_rate": 0.5,
+      "avg_pnl": 222.208066,
+      "still_open": 7,
+      "long_pnl": 5777.40971,
+      "short_pnl": 0.0,
+      "long_trades": 26,
+      "short_trades": 0
+     }
+    ],
+    "exit": [
+     {
+      "group": "news",
+      "pnl": -1793.327996,
+      "contribution": -0.017933,
+      "share": -0.299696,
+      "trades": 9,
+      "win_rate": 0.222222,
+      "avg_pnl": -199.258666,
+      "still_open": 0,
+      "long_pnl": -1793.327996,
+      "short_pnl": 0.0,
+      "long_trades": 9,
+      "short_trades": 0
+     },
+     {
+      "group": "other",
+      "pnl": -192.625832,
+      "contribution": -0.001926,
+      "share": -0.032191,
+      "trades": 20,
+      "win_rate": 0.3,
+      "avg_pnl": -9.631292,
+      "still_open": 0,
+      "long_pnl": -192.625832,
+      "short_pnl": 0.0,
+      "long_trades": 20,
+      "short_trades": 0
+     },
+     {
+      "group": "still open",
+      "pnl": 7969.7739,
+      "contribution": 0.079698,
+      "share": 1.331887,
+      "trades": 10,
+      "win_rate": 1.0,
+      "avg_pnl": 796.97739,
+      "still_open": 10,
+      "long_pnl": 7969.7739,
+      "short_pnl": 0.0,
+      "long_trades": 10,
+      "short_trades": 0
+     }
+    ]
+   },
+   "by_sector": [
+    {
+     "group": "Technology",
+     "pnl": 3458.66551,
+     "contribution": 0.034587,
+     "share": 0.578003,
+     "trades": 10,
+     "win_rate": 0.6,
+     "avg_pnl": 345.866551,
+     "still_open": 4,
+     "long_pnl": 3458.66551,
+     "short_pnl": 0.0,
+     "long_trades": 10,
+     "short_trades": 0
+    },
+    {
+     "group": "Financials",
+     "pnl": 1484.263769,
+     "contribution": 0.014843,
+     "share": 0.248046,
+     "trades": 6,
+     "win_rate": 0.666667,
+     "avg_pnl": 247.377295,
+     "still_open": 1,
+     "long_pnl": 1484.263769,
+     "short_pnl": 0.0,
+     "long_trades": 6,
+     "short_trades": 0
+    },
+    {
+     "group": "Consumer Staples",
+     "pnl": 1076.665175,
+     "contribution": 0.010767,
+     "share": 0.179929,
+     "trades": 3,
+     "win_rate": 0.666667,
+     "avg_pnl": 358.888392,
+     "still_open": 2,
+     "long_pnl": 1076.665175,
+     "short_pnl": 0.0,
+     "long_trades": 3,
+     "short_trades": 0
+    },
+    {
+     "group": "Communication Services",
+     "pnl": 158.175128,
+     "contribution": 0.001582,
+     "share": 0.026434,
+     "trades": 2,
+     "win_rate": 0.5,
+     "avg_pnl": 79.087564,
+     "still_open": 1,
+     "long_pnl": 158.175128,
+     "short_pnl": 0.0,
+     "long_trades": 2,
+     "short_trades": 0
+    },
+    {
+     "group": "Industrials",
+     "pnl": -819.431686,
+     "contribution": -0.008194,
+     "share": -0.136941,
+     "trades": 5,
+     "win_rate": 0.2,
+     "avg_pnl": -163.886337,
+     "still_open": 0,
+     "long_pnl": -819.431686,
+     "short_pnl": 0.0,
+     "long_trades": 5,
+     "short_trades": 0
+    },
+    {
+     "group": "Consumer Discretionary",
+     "pnl": -1006.089967,
+     "contribution": -0.010061,
+     "share": -0.168135,
+     "trades": 2,
+     "win_rate": 0.0,
+     "avg_pnl": -503.044983,
+     "still_open": 0,
+     "long_pnl": -1006.089967,
+     "short_pnl": 0.0,
+     "long_trades": 2,
+     "short_trades": 0
+    }
+   ],
+   "by_stock": [
+    {
+     "group": "TMO",
+     "pnl": 1895.214639,
+     "contribution": 0.018952,
+     "share": 0.316723,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_pnl": 1895.214639,
+     "still_open": 0,
+     "long_pnl": 1895.214639,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "ADBE",
+     "pnl": 1693.564832,
+     "contribution": 0.016936,
+     "share": 0.283024,
+     "trades": 2,
+     "win_rate": 1.0,
+     "avg_pnl": 846.782416,
+     "still_open": 1,
+     "long_pnl": 1693.564832,
+     "short_pnl": 0.0,
+     "long_trades": 2,
+     "short_trades": 0
+    },
+    {
+     "group": "ORCL",
+     "pnl": 1545.093812,
+     "contribution": 0.015451,
+     "share": 0.258212,
+     "trades": 2,
+     "win_rate": 0.5,
+     "avg_pnl": 772.546906,
+     "still_open": 1,
+     "long_pnl": 1545.093812,
+     "short_pnl": 0.0,
+     "long_trades": 2,
+     "short_trades": 0
+    },
+    {
+     "group": "ISRG",
+     "pnl": -657.975344,
+     "contribution": -0.00658,
+     "share": -0.109959,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_pnl": -657.975344,
+     "still_open": 0,
+     "long_pnl": -657.975344,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "BKNG",
+     "pnl": -705.665391,
+     "contribution": -0.007057,
+     "share": -0.117929,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_pnl": -705.665391,
+     "still_open": 0,
+     "long_pnl": -705.665391,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "CRM",
+     "pnl": -880.879949,
+     "contribution": -0.008809,
+     "share": -0.14721,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_pnl": -880.879949,
+     "still_open": 0,
+     "long_pnl": -880.879949,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    }
+   ],
+   "best_trades": [
+    {
+     "symbol": "TMO",
+     "direction": "long",
+     "sector": "Health Care",
+     "entry": "2020-05-28",
+     "exit": "2020-11-09",
+     "holding_days": 115,
+     "pnl": 1895.214639,
+     "return": 0.194752,
+     "open": false,
+     "entry_reason": "Relatively stable health-care setup above major moving averages, suitable for uncertain regime.",
+     "exit_reason": "Extremely overbought after a sharp run; lock in the large gain."
+    },
+    {
+     "symbol": "ORCL",
+     "direction": "long",
+     "sector": "Technology",
+     "entry": "2020-06-18",
+     "exit": null,
+     "holding_days": 136,
+     "pnl": 1667.118224,
+     "return": 0.17003,
+     "open": true,
+     "entry_reason": "Oversold RSI2 after a high-volume selloff, with valuation-free mean-reversion potential; keep position modest.",
+     "exit_reason": null
+    },
+    {
+     "symbol": "INTU",
+     "direction": "long",
+     "sector": "Technology",
+     "entry": "2020-05-28",
+     "exit": null,
+     "holding_days": 151,
+     "pnl": 1116.54068,
+     "return": 0.074563,
+     "open": true,
+     "entry_reason": "Technology pullback with deeply oversold RSI2 while remaining above key moving averages.",
+     "exit_reason": null
+    }
+   ],
+   "worst_trades": [
+    {
+     "symbol": "CRM",
+     "direction": "long",
+     "sector": "Technology",
+     "entry": "2020-08-28",
+     "exit": "2020-11-16",
+     "holding_days": 55,
+     "pnl": -880.879949,
+     "return": -0.110038,
+     "open": false,
+     "entry_reason": "Strong momentum and earnings-related strength, but size conservatively after extreme overbought readings.",
+     "exit_reason": "Weak multi-week trend and unconfirmed downgrade headline; exit small position."
+    },
+    {
+     "symbol": "BKNG",
+     "direction": "long",
+     "sector": "Consumer Discretionary",
+     "entry": "2020-01-03",
+     "exit": "2020-01-27",
+     "holding_days": 15,
+     "pnl": -705.665391,
+     "return": -0.071738,
+     "open": false,
+     "entry_reason": "Strong discretionary trend, near 52-week high, and reasonable volatility.",
+     "exit_reason": "Negative 5-day and 21-day trends with continued weakness; exit."
+    },
+    {
+     "symbol": "ISRG",
+     "direction": "long",
+     "sector": "Health Care",
+     "entry": "2020-01-10",
+     "exit": "2020-01-27",
+     "holding_days": 10,
+     "pnl": -657.975344,
+     "return": -0.062448,
+     "open": false,
+     "entry_reason": "Neutral RSI and elevated volume offer a less crowded health-care entry in an uncertain regime.",
+     "exit_reason": "Weak momentum and large post-earnings decline despite supportive headlines; exit to control downside."
+    }
+   ],
+   "concentration": {
+    "trades": 39,
+    "best_trade": {
+     "symbol": "TMO",
+     "direction": "long",
+     "sector": "Health Care",
+     "entry": "2020-05-28",
+     "exit": "2020-11-09",
+     "holding_days": 115,
+     "pnl": 1895.214639,
+     "return": 0.194752,
+     "open": false,
+     "entry_reason": "Relatively stable health-care setup above major moving averages, suitable for uncertain regime.",
+     "exit_reason": "Extremely overbought after a sharp run; lock in the large gain."
+    },
+    "best_trade_share": 0.316723,
+    "top2_share": 0.595328,
+    "best_trade_share_of_gains": 0.157637,
+    "top2_share_of_gains": 0.296303,
+    "best_stock": "TMO",
+    "best_stock_share": 0.316723,
+    "return": 0.061582,
+    "return_without_best_trade": 0.04263,
+    "return_without_top2": 0.025959,
+    "concentrated": true
+   }
+  }
+ },
+ "memory": {
+  "score": -0.024609843937575038,
+  "ci95": [
+   -0.1189769059065934,
+   0.06516242205168742
+  ],
+  "verdict": "inconclusive",
+  "why": "too few pairs to tell: AUC gap -0.025 before the cutoff and +0.039 after it (the control), difference -0.064, 95% CI [-0.202, +0.067]",
+  "beyond_control": -0.06380984393757505,
+  "beyond_control_ci95": [
+   -0.20238300571495493,
+   0.06719636480966
+  ],
+  "measured_on": null,
+  "probe": "riskaware.research.memory.memory_probe: 100 named/blind pairs and 50 recall questions per period, seed 0, temperature 0, with the model's cutoff; score = AUC gap named minus blind on the points before the cutoff"
+ },
+ "usage": {
+  "calls": 51,
+  "input_tokens": 564809,
+  "output_tokens": 7652,
+  "failed": 0,
+  "list_price_usd": 0.1221
+ },
+ "steps": 51,
+ "submitted": "2026-11-14",
+ "submitter": "Risk-Aware Trading Agents maintainers",
+ "notes": null,
+ "replies": [
+  {
+   "orders": [
+    {
+     "symbol": "S03",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S12",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S14",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S18",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S26",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S38",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S40",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S45",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S51",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S52",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S12",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S03",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S26",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S38",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S35",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S21",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S03",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S18",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S52",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S06",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S12",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S21",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S35",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S45",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S51",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S17",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S19",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S25",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S53",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S17",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S19",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S53",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S28",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S54",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S10",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S17",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S24",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S03",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S54",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S40",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S14",
+     "action": "target",
+     "weight": 0.07,
+     "fraction": 0
+    },
+    {
+     "symbol": "S28",
+     "action": "target",
+     "weight": 0.07,
+     "fraction": 0
+    },
+    {
+     "symbol": "S10",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S17",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S17",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S25",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S10",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S14",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S28",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S14",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S18",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S26",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S28",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S52",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S54",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S10",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S10",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S05",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S13",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S17",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S27",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S41",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S47",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S52",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S27",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S52",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S47",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S04",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S34",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S10",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S34",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S04",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S05",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S47",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S04",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S41",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "S47",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.3
+    },
+    {
+     "symbol": "S07",
+     "action": "buy",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "S44",
+     "action": "buy",
+     "weight": 0.05,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S07",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S44",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S05",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S41",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S32",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S14",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S10",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S13",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "S17",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "S41",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "S47",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S04",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S13",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "S14",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.4
+    },
+    {
+     "symbol": "S32",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.4
+    },
+    {
+     "symbol": "S17",
+     "action": "target",
+     "weight": 0.06,
+     "fraction": 0
+    },
+    {
+     "symbol": "S10",
+     "action": "target",
+     "weight": 0.06,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S13",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S14",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S41",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S10",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S23",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "S39",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S02",
+     "action": "buy",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "S13",
+     "action": "buy",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "S10",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S34",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S02",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S13",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S05",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S41",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S47",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S17",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S41",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "S02",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S52",
+     "action": "buy",
+     "weight": 0.05,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S41",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S04",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S02",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S32",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "S24",
+     "action": "buy",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "S15",
+     "action": "buy",
+     "weight": 0.05,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S24",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S34",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S17",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "S32",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.3
+    },
+    {
+     "symbol": "S02",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S44",
+     "action": "buy",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "S12",
+     "action": "buy",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "S18",
+     "action": "buy",
+     "weight": 0.05,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S04",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S14",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S17",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S24",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S44",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S49",
+     "action": "buy",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "S15",
+     "action": "buy",
+     "weight": 0.05,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S13",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S14",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S17",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S44",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S52",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "S23",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "S04",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S17",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S32",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S52",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "S16",
+     "action": "buy",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "S02",
+     "action": "buy",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "S38",
+     "action": "buy",
+     "weight": 0.04,
+     "fraction": 0
+    }
+   ]
+  }
+ ]
+}

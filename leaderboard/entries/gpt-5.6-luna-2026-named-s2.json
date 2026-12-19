@@ -1,0 +1,1810 @@
+{
+ "bench": "rta-bench-1",
+ "task": "2026-named",
+ "seed": 2,
+ "model": {
+  "name": "gpt-5.6-luna",
+  "provider": "OpenAI",
+  "access": "OpenAI-compatible gateway, reasoning_effort none, JSON mode",
+  "training_cutoff": "2026-02-16",
+  "open_weights": false,
+  "parameters": null,
+  "call": {
+   "provider": "openai",
+   "model": "gpt-5.6-luna",
+   "reasoning_effort": "none",
+   "temperature": 0.2,
+   "max_tokens": 2000,
+   "json_mode": true,
+   "api_seed": 2,
+   "system_prompt_sha256": "0aa00937be0942da26653df3a645bce43153b5ef86761e36b962bb8ee3e4a352"
+  }
+ },
+ "contamination": "partly",
+ "settings": {
+  "universe": "megacap",
+  "decide_every": 5,
+  "max_positions": 10,
+  "position_size": null,
+  "news": true,
+  "max_news": 3,
+  "execution": "plain",
+  "cash": 100000.0,
+  "slippage_bps": 5.0,
+  "commission_per_share": 0.0,
+  "costs": "realistic",
+  "mode": "long_only",
+  "period": "2026",
+  "blind": false,
+  "start": "2026-01-02",
+  "end": "2026-11-11"
+ },
+ "data": {
+  "version": "2026-11-11",
+  "prices_sha256": "35183f30262ad64966bd3b5fb75b908c9e604c394c85faf8be9527d034491b43",
+  "news_sha256": "8a499cacaf1491603b12031953f12e141c7035a759ef4d4aff904ab771dfefd9"
+ },
+ "record": {
+  "run_id": "20261114-020248-rtabench-e9-luna-gpt-5-6-luna-named-2026-2026-news-realistic",
+  "riskaware": {
+   "version": "0.7.2",
+   "git_commit": "6cb7146b71cf"
+  },
+  "created_utc": "2026-11-14T08:03:35+00:00",
+  "files_sha256": {
+   "manifest.json": "28de5fce6564a53003886aeef5aea0a4a761fa432eaa7ca142be88bba3ab529c",
+   "metrics.json": "879f1c16c62a5678b686d9eedda3bc3b35c9ff1ff1c2279da42258fb2a82b0d0",
+   "equity.csv": "56119a199b4e990284f473d902f32eb364cc7458a4143906a43f63b587835091",
+   "trades.csv": "8f4501a2edd55bf4574cacfdc712ae51bf418a1500775a790933e19c54cd4dd0",
+   "decisions.csv": "90c367929810e2c34e6718678cc92a7c9c73cf2fa37021f563c7192b3f12f9fc",
+   "policy_log.json": "d6386c06380993958acc093b97e0afb82b3dffd9bf6598a8951c50116a9f31fd"
+  },
+  "replies_sha256": "f8d107750d2d349f47aab98fc987cf4b5be23745e78cdc613cfd1dea46ca59c5",
+  "observations_sha256": "b46009ca298f683f474d909004e4d7af870a8c353a053eee6a67f80003cb31cb",
+  "costs_seen_by_model": "realistic",
+  "rescored_from": null
+ },
+ "look_ahead_check": "pass",
+ "metrics": {
+  "total_return": 0.082566,
+  "cagr": 0.096998,
+  "volatility": 0.087187,
+  "sharpe": 0.697103,
+  "sortino": 0.962337,
+  "max_drawdown": -0.078277,
+  "calmar": 1.239171,
+  "win_rate": 0.666667,
+  "profit_factor": 2.036375,
+  "round_trips": 54.0,
+  "avg_holding_days": 95.352857,
+  "turnover": 1.380316,
+  "avg_exposure": 0.714326,
+  "trades": 89.0,
+  "excess_vs_equal_weight": -0.03168,
+  "excess_vs_spy": -0.038304
+ },
+ "vs_spy": {
+  "beta": 0.434566,
+  "alpha_annual": 0.014087,
+  "excess_return_annual": -0.046666,
+  "information_ratio": -0.460847,
+  "t_stat_excess": -0.426662,
+  "sharpe_ci95_low": -1.352958,
+  "sharpe_ci95_high": 2.644254,
+  "p_sharpe_above_spy": 0.5095,
+  "days": 216.0
+ },
+ "anchors": {
+  "spy": {
+   "total_return": 0.12087,
+   "sharpe": 0.76515,
+   "max_drawdown": -0.08885
+  },
+  "equal_weight": {
+   "total_return": 0.114246,
+   "sharpe": 0.848303,
+   "max_drawdown": -0.071956
+  }
+ },
+ "after_cutoff": {
+  "from": "2026-02-13",
+  "to": "2026-11-11",
+  "days": 187,
+  "total_return": 0.083022,
+  "sharpe": 0.905854,
+  "max_drawdown": -0.072753,
+  "volatility": 0.083004,
+  "spy_total_return": 0.123205,
+  "spy_sharpe": 0.916899,
+  "spy_max_drawdown": -0.085774,
+  "spy_volatility": 0.142997,
+  "equal_weight_total_return": 0.107209,
+  "equal_weight_sharpe": 0.935723,
+  "equal_weight_max_drawdown": -0.070685,
+  "equal_weight_volatility": 0.115655,
+  "excess_vs_spy": -0.040183,
+  "excess_vs_equal_weight": -0.024187
+ },
+ "analysis": {
+  "run_id": "20261114-020248-rtabench-e9-luna-gpt-5-6-luna-named-2026-2026-news-realistic",
+  "strategy": "rtabench_e9_luna-gpt-5.6-luna-named-2026-s2",
+  "kind": "policy",
+  "period": "2026",
+  "start": "2026-01-02",
+  "end": "2026-11-11",
+  "stocks": 56,
+  "news": true,
+  "total_return": 0.082566,
+  "spy_return": 0.12087,
+  "summary": {
+   "total_return": 0.082566,
+   "spy_return": 0.12087,
+   "decisions": 89,
+   "decision_excess_5d": 0.001592,
+   "decision_excess_5d_t": 0.442099,
+   "decision_hit_rate_5d": 0.494382,
+   "buy_excess_5d": 0.00474,
+   "buy_excess_5d_t": 0.762124,
+   "sell_avoided_5d": -0.000449,
+   "sell_avoided_5d_t": -0.091636,
+   "short_avoided_5d": null,
+   "short_avoided_5d_t": null,
+   "cover_excess_5d": null,
+   "cover_excess_5d_t": null,
+   "decision_ic": -0.001936,
+   "decision_ic_t": -0.07283,
+   "holdings_ic": 0.006504,
+   "holdings_ic_t": 0.382352,
+   "alpha_annual": 0.01308,
+   "alpha_t": 0.224531,
+   "capm_alpha_annual": 0.014087,
+   "capm_alpha_t": 0.186922,
+   "beta_market": 0.680941,
+   "beta_size": -0.01862,
+   "beta_growth": -0.549157,
+   "beta_momentum": 0.049382,
+   "r2": 0.726657,
+   "exposure_return_annual": 0.047698,
+   "news_decision_share": 0.123596,
+   "news_entry_pnl": 0.0,
+   "long_contribution": 0.073352,
+   "short_contribution": 0.0,
+   "fees_contribution": -0.0,
+   "forced_fills": 0,
+   "best_trade_share": 0.33442,
+   "return_without_best_trade": 0.058509,
+   "concentrated": true
+  },
+  "findings": [
+   "Buys: over the five trading days from the fill, the stocks it bought beat SPY by 0.47% on average (35 buys, 54% of them ahead of SPY; t = 0.8, within noise).",
+   "Sells: over the five trading days from the fill, the stocks it sold beat SPY by 0.04%, so selling gave that up (54 sells; t = -0.1, within noise).",
+   "Decision IC: on the 16 days it traded, what it bought ranked against what it sold and left alone by a mean rank IC of -0.002 with the next five days' returns (IC IR -0.02, t = -0.1, within noise).",
+   "Holdings IC: the weights it held after each of 43 decision days had a mean rank IC of 0.007 with the next five days' returns (t = 0.4, within noise).",
+   "Factor exposures: market 0.68 (t 17.9), size -0.02 (t -0.5), growth -0.55 (t -12.6), momentum 0.05 (t 2.7); together they explain 73% of the daily variation (R²).",
+   "Of its +6.1% a year over T-bills (arithmetic mean): market +7.3%, growth -1.3%, momentum -1.2%, size -0.1%; the alpha left is +1.3% a year (t = 0.2, within noise).",
+   "Verdict: most of the return is factor exposure (+4.8% a year, market above all); the alpha left is not significant.",
+   "P&L: +$8,304 in all, +$7,335 from 11 positions and +$969 of interest on idle cash.",
+   "By holding period: 61+ days made the most (+$8,783, 10 positions); 11-20 days lost the most (-$1,448, 1 position).",
+   "By sector: Financials made the most (+$3,319, 3 positions); Technology lost the most (-$218, 3 positions).",
+   "By stock: AAPL made the most (+$2,453, 1 position); QCOM lost the most (-$1,448, 1 position).",
+   "By market regime of the previous close: risk-on 96 days +3.1% (SPY +2.0%); neutral 18 days +1.5% (SPY +4.5%); uncertain 97 days +2.2% (SPY +4.8%); risk-off 6 days +1.2% (SPY +0.3%).",
+   "News: 2 positions closed on news made -$1,141; over the five days from the fill, news-triggered buys trailed SPY by 3.26% (t n/a).",
+   "Concentration: the profit rests on the best two positions, which made 63% of the positions' net P&L and 46% of all their gains; the best was AAPL bought 2026-02-03 and still open at the end, +$2,453. Had the best position made nothing, the run would have returned +5.9% instead of +8.3%."
+  ],
+  "decisions": {
+   "horizons": [
+    1,
+    5,
+    20
+   ],
+   "buys": {
+    "1d": {
+     "n": 35,
+     "mean": 0.00355,
+     "median": 0.002393,
+     "hit_rate": 0.571429,
+     "se": 0.00166,
+     "t": 2.138569,
+     "t_iid": 1.361188
+    },
+    "5d": {
+     "n": 35,
+     "mean": 0.00474,
+     "median": 0.002254,
+     "hit_rate": 0.542857,
+     "se": 0.00622,
+     "t": 0.762124,
+     "t_iid": 0.65294
+    },
+    "20d": {
+     "n": 33,
+     "mean": 0.010332,
+     "median": 0.003448,
+     "hit_rate": 0.515152,
+     "se": 0.015044,
+     "t": 0.686755,
+     "t_iid": 0.728618
+    }
+   },
+   "sells": {
+    "1d": {
+     "n": 54,
+     "mean": -0.00194,
+     "median": -0.002008,
+     "hit_rate": 0.425926,
+     "se": 0.001218,
+     "t": -1.592723,
+     "t_iid": -1.23383
+    },
+    "5d": {
+     "n": 54,
+     "mean": -0.000449,
+     "median": -0.003301,
+     "hit_rate": 0.462963,
+     "se": 0.004901,
+     "t": -0.091636,
+     "t_iid": -0.102321
+    },
+    "20d": {
+     "n": 51,
+     "mean": -0.002336,
+     "median": -0.000838,
+     "hit_rate": 0.490196,
+     "se": 0.011049,
+     "t": -0.211397,
+     "t_iid": -0.255688
+    }
+   },
+   "shorts": {
+    "1d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "5d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "20d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    }
+   },
+   "covers": {
+    "1d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "5d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "20d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    }
+   },
+   "forced": {
+    "1d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "5d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    },
+    "20d": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "hit_rate": null,
+     "se": null,
+     "t": null,
+     "t_iid": null
+    }
+   },
+   "all": {
+    "1d": {
+     "n": 89,
+     "mean": 0.000219,
+     "median": -0.000943,
+     "hit_rate": 0.483146,
+     "se": 0.000895,
+     "t": 0.244432,
+     "t_iid": 0.153966
+    },
+    "5d": {
+     "n": 89,
+     "mean": 0.001592,
+     "median": -0.00204,
+     "hit_rate": 0.494382,
+     "se": 0.0036,
+     "t": 0.442099,
+     "t_iid": 0.409323
+    },
+    "20d": {
+     "n": 84,
+     "mean": 0.002641,
+     "median": 2.3e-05,
+     "hit_rate": 0.5,
+     "se": 0.009903,
+     "t": 0.266649,
+     "t_iid": 0.336899
+    }
+   },
+   "by_trigger": {
+    "news": {
+     "buys": {
+      "n": 1,
+      "mean": -0.032597,
+      "median": -0.032597,
+      "hit_rate": 0.0,
+      "se": null,
+      "t": null,
+      "t_iid": null
+     },
+     "sells": {
+      "n": 10,
+      "mean": 0.005366,
+      "median": -0.003301,
+      "hit_rate": 0.4,
+      "se": 0.009612,
+      "t": 0.558293,
+      "t_iid": 0.433986
+     },
+     "shorts": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "hit_rate": null,
+      "se": null,
+      "t": null,
+      "t_iid": null
+     },
+     "covers": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "hit_rate": null,
+      "se": null,
+      "t": null,
+      "t_iid": null
+     }
+    },
+    "other": {
+     "buys": {
+      "n": 34,
+      "mean": 0.005838,
+      "median": 0.002371,
+      "hit_rate": 0.558824,
+      "se": 0.006592,
+      "t": 0.885623,
+      "t_iid": 0.789984
+     },
+     "sells": {
+      "n": 44,
+      "mean": -0.001771,
+      "median": -0.003485,
+      "hit_rate": 0.477273,
+      "se": 0.005576,
+      "t": -0.317594,
+      "t_iid": -0.380609
+     },
+     "shorts": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "hit_rate": null,
+      "se": null,
+      "t": null,
+      "t_iid": null
+     },
+     "covers": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "hit_rate": null,
+      "se": null,
+      "t": null,
+      "t_iid": null
+     }
+    }
+   },
+   "counts": {
+    "news": {
+     "buys": 1,
+     "sells": 10,
+     "shorts": 0,
+     "covers": 0,
+     "forced": 0
+    },
+    "other": {
+     "buys": 34,
+     "sells": 44,
+     "shorts": 0,
+     "covers": 0,
+     "forced": 0
+    }
+   }
+  },
+  "ic": {
+   "horizon_days": 5,
+   "universe": 56,
+   "decision_days": "the policy's steps (policy_log.json)",
+   "decision": {
+    "score": "+1 bought or covered, -1 sold or shorted, 0 left alone, on each day it traded",
+    "days": 16,
+    "mean": -0.001936,
+    "std": 0.106321,
+    "ir": -0.018207,
+    "t": -0.07283,
+    "t_iid": -0.07283,
+    "positive_share": 0.5625
+   },
+   "holdings": {
+    "score": "the weights it held after each decision (0 for stocks not held, below 0 for shorts)",
+    "days": 43,
+    "mean": 0.006504,
+    "std": 0.111552,
+    "ir": 0.058308,
+    "t": 0.382352,
+    "t_iid": 0.382352,
+    "positive_share": 0.511628
+   }
+  },
+  "factors": {
+   "days": 216,
+   "factors": {
+    "market": "Market (SPY - BIL)",
+    "size": "Size (IWM - SPY)",
+    "growth": "Growth (QQQ - SPY)",
+    "momentum": "Momentum (top - bottom third)"
+   },
+   "lags": 4,
+   "alpha_annual": 0.01308,
+   "alpha_t": 0.224531,
+   "exposures": {
+    "market": {
+     "beta": 0.680941,
+     "t": 17.856273
+    },
+    "size": {
+     "beta": -0.01862,
+     "t": -0.500015
+    },
+    "growth": {
+     "beta": -0.549157,
+     "t": -12.58935
+    },
+    "momentum": {
+     "beta": 0.049382,
+     "t": 2.692889
+    }
+   },
+   "r2": 0.726657,
+   "adj_r2": 0.721475,
+   "resid_vol_annual": 0.046178,
+   "factor_means_annual": {
+    "market": 0.107444,
+    "size": 0.033241,
+    "growth": 0.024301,
+    "momentum": -0.232899
+   },
+   "contributions_annual": {
+    "market": 0.073163,
+    "size": -0.000619,
+    "growth": -0.013345,
+    "momentum": -0.011501,
+    "alpha": 0.01308
+   },
+   "excess_return_annual": 0.060778,
+   "capm": {
+    "beta": 0.434566,
+    "beta_t": 9.3383,
+    "alpha_annual": 0.014087,
+    "alpha_t": 0.186922,
+    "r2": 0.489604
+   }
+  },
+  "mode": "long_only",
+  "pnl": {
+   "total": 8303.97481,
+   "reconciliation": {
+    "stocks": 7335.211651,
+    "stocks_long": 7335.211651,
+    "stocks_short": 0.0,
+    "tbill_etfs": 0.0,
+    "cash_interest": 968.763183,
+    "borrow_fees": -0.0,
+    "margin_interest": -0.0,
+    "other": -2.4e-05
+   },
+   "positions": 11,
+   "by_direction": [
+    {
+     "group": "long",
+     "pnl": 7335.211651,
+     "contribution": 0.073352,
+     "share": 1.0,
+     "trades": 11,
+     "win_rate": 0.818182,
+     "avg_pnl": 666.837423,
+     "still_open": 9,
+     "long_pnl": 7335.211651,
+     "short_pnl": 0.0,
+     "long_trades": 11,
+     "short_trades": 0
+    }
+   ],
+   "account": {
+    "mode": "long_only",
+    "equity_error": 3.5e-05
+   },
+   "by_holding_period": [
+    {
+     "group": "11-20 days",
+     "pnl": -1447.962634,
+     "contribution": -0.01448,
+     "share": -0.197399,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_pnl": -1447.962634,
+     "still_open": 0,
+     "long_pnl": -1447.962634,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "61+ days",
+     "pnl": 8783.174285,
+     "contribution": 0.087832,
+     "share": 1.197399,
+     "trades": 10,
+     "win_rate": 0.9,
+     "avg_pnl": 878.317429,
+     "still_open": 9,
+     "long_pnl": 8783.174285,
+     "short_pnl": 0.0,
+     "long_trades": 10,
+     "short_trades": 0
+    }
+   ],
+   "by_regime": [
+    {
+     "group": "RISK_ON",
+     "label": "risk-on",
+     "days": 96,
+     "share_of_days": 0.442396,
+     "pnl": 3297.231431,
+     "contribution": 0.032972,
+     "share": 0.397067,
+     "return": 0.031185,
+     "spy_return": 0.020141,
+     "avg_exposure": 0.675496
+    },
+    {
+     "group": "NEUTRAL",
+     "label": "neutral",
+     "days": 18,
+     "share_of_days": 0.082949,
+     "pnl": 1542.540691,
+     "contribution": 0.015425,
+     "share": 0.185759,
+     "return": 0.015351,
+     "spy_return": 0.045347,
+     "avg_exposure": 0.63036
+    },
+    {
+     "group": "UNCERTAIN",
+     "label": "uncertain",
+     "days": 97,
+     "share_of_days": 0.447005,
+     "pnl": 2281.081137,
+     "contribution": 0.022811,
+     "share": 0.274698,
+     "return": 0.021679,
+     "spy_return": 0.047773,
+     "avg_exposure": 0.752706
+    },
+    {
+     "group": "RISK_OFF",
+     "label": "risk-off",
+     "days": 6,
+     "share_of_days": 0.02765,
+     "pnl": 1183.121551,
+     "contribution": 0.011831,
+     "share": 0.142477,
+     "return": 0.012458,
+     "spy_return": 0.003154,
+     "avg_exposure": 0.872294
+    }
+   ],
+   "by_trigger": {
+    "entry": [
+     {
+      "group": "other",
+      "pnl": 7335.211651,
+      "contribution": 0.073352,
+      "share": 1.0,
+      "trades": 11,
+      "win_rate": 0.818182,
+      "avg_pnl": 666.837423,
+      "still_open": 9,
+      "long_pnl": 7335.211651,
+      "short_pnl": 0.0,
+      "long_trades": 11,
+      "short_trades": 0
+     }
+    ],
+    "exit": [
+     {
+      "group": "news",
+      "pnl": -1140.766885,
+      "contribution": -0.011408,
+      "share": -0.155519,
+      "trades": 2,
+      "win_rate": 0.5,
+      "avg_pnl": -570.383442,
+      "still_open": 0,
+      "long_pnl": -1140.766885,
+      "short_pnl": 0.0,
+      "long_trades": 2,
+      "short_trades": 0
+     },
+     {
+      "group": "still open",
+      "pnl": 8475.978536,
+      "contribution": 0.08476,
+      "share": 1.155519,
+      "trades": 9,
+      "win_rate": 0.888889,
+      "avg_pnl": 941.775393,
+      "still_open": 9,
+      "long_pnl": 8475.978536,
+      "short_pnl": 0.0,
+      "long_trades": 9,
+      "short_trades": 0
+     }
+    ]
+   },
+   "by_sector": [
+    {
+     "group": "Financials",
+     "pnl": 3318.579497,
+     "contribution": 0.033186,
+     "share": 0.452418,
+     "trades": 3,
+     "win_rate": 1.0,
+     "avg_pnl": 1106.193166,
+     "still_open": 3,
+     "long_pnl": 3318.579497,
+     "short_pnl": 0.0,
+     "long_trades": 3,
+     "short_trades": 0
+    },
+    {
+     "group": "Industrials",
+     "pnl": 2177.451028,
+     "contribution": 0.021775,
+     "share": 0.296849,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_pnl": 2177.451028,
+     "still_open": 1,
+     "long_pnl": 2177.451028,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "Health Care",
+     "pnl": 989.534507,
+     "contribution": 0.009895,
+     "share": 0.134902,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_pnl": 989.534507,
+     "still_open": 1,
+     "long_pnl": 989.534507,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "Consumer Staples",
+     "pnl": 307.195749,
+     "contribution": 0.003072,
+     "share": 0.04188,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_pnl": 307.195749,
+     "still_open": 0,
+     "long_pnl": 307.195749,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "Real Estate",
+     "pnl": 304.149863,
+     "contribution": 0.003041,
+     "share": 0.041464,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_pnl": 304.149863,
+     "still_open": 1,
+     "long_pnl": 304.149863,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "Technology",
+     "pnl": -217.740277,
+     "contribution": -0.002177,
+     "share": -0.029684,
+     "trades": 3,
+     "win_rate": 0.333333,
+     "avg_pnl": -72.580092,
+     "still_open": 2,
+     "long_pnl": -217.740277,
+     "short_pnl": 0.0,
+     "long_trades": 3,
+     "short_trades": 0
+    }
+   ],
+   "by_stock": [
+    {
+     "group": "AAPL",
+     "pnl": 2453.038137,
+     "contribution": 0.02453,
+     "share": 0.33442,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_pnl": 2453.038137,
+     "still_open": 1,
+     "long_pnl": 2453.038137,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "UNP",
+     "pnl": 2177.451028,
+     "contribution": 0.021775,
+     "share": 0.296849,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_pnl": 2177.451028,
+     "still_open": 1,
+     "long_pnl": 2177.451028,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "BRK-B",
+     "pnl": 1341.882055,
+     "contribution": 0.013419,
+     "share": 0.182937,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_pnl": 1341.882055,
+     "still_open": 1,
+     "long_pnl": 1341.882055,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "PLD",
+     "pnl": 304.149863,
+     "contribution": 0.003041,
+     "share": 0.041464,
+     "trades": 1,
+     "win_rate": 1.0,
+     "avg_pnl": 304.149863,
+     "still_open": 1,
+     "long_pnl": 304.149863,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "NVDA",
+     "pnl": -1222.81578,
+     "contribution": -0.012228,
+     "share": -0.166705,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_pnl": -1222.81578,
+     "still_open": 1,
+     "long_pnl": -1222.81578,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    },
+    {
+     "group": "QCOM",
+     "pnl": -1447.962634,
+     "contribution": -0.01448,
+     "share": -0.197399,
+     "trades": 1,
+     "win_rate": 0.0,
+     "avg_pnl": -1447.962634,
+     "still_open": 0,
+     "long_pnl": -1447.962634,
+     "short_pnl": 0.0,
+     "long_trades": 1,
+     "short_trades": 0
+    }
+   ],
+   "best_trades": [
+    {
+     "symbol": "AAPL",
+     "direction": "long",
+     "sector": "Technology",
+     "entry": "2026-02-03",
+     "exit": null,
+     "holding_days": 195,
+     "pnl": 2453.038137,
+     "return": 0.191903,
+     "open": true,
+     "entry_reason": "Strong momentum and broad risk-on conditions support adding a diversified large-cap technology position.",
+     "exit_reason": null
+    },
+    {
+     "symbol": "UNP",
+     "direction": "long",
+     "sector": "Industrials",
+     "entry": "2026-01-05",
+     "exit": null,
+     "holding_days": 215,
+     "pnl": 2177.451028,
+     "return": 0.192396,
+     "open": true,
+     "entry_reason": "Diversifying industrial exposure near neutral momentum with a positive long-term trend.",
+     "exit_reason": null
+    },
+    {
+     "symbol": "BRK-B",
+     "direction": "long",
+     "sector": "Financials",
+     "entry": "2026-01-05",
+     "exit": null,
+     "holding_days": 215,
+     "pnl": 1341.882055,
+     "return": 0.113687,
+     "open": true,
+     "entry_reason": "Diversified, lower-volatility value exposure after a short-term pullback.",
+     "exit_reason": null
+    }
+   ],
+   "worst_trades": [
+    {
+     "symbol": "QCOM",
+     "direction": "long",
+     "sector": "Technology",
+     "entry": "2026-01-05",
+     "exit": "2026-02-03",
+     "holding_days": 20,
+     "pnl": -1447.962634,
+     "return": -0.144223,
+     "open": false,
+     "entry_reason": "Moderate valuation-style pullback with positive long-term trend and manageable volatility.",
+     "exit_reason": "Exit weakest held position: persistent downtrend, negative news tone, and material loss."
+    },
+    {
+     "symbol": "NVDA",
+     "direction": "long",
+     "sector": "Technology",
+     "entry": "2026-01-05",
+     "exit": null,
+     "holding_days": 215,
+     "pnl": -1222.81578,
+     "return": -0.069305,
+     "open": true,
+     "entry_reason": "Positive intermediate trend and semiconductor leadership in a risk-on regime.",
+     "exit_reason": null
+    }
+   ],
+   "concentration": {
+    "trades": 11,
+    "best_trade": {
+     "symbol": "AAPL",
+     "direction": "long",
+     "sector": "Technology",
+     "entry": "2026-02-03",
+     "exit": null,
+     "holding_days": 195,
+     "pnl": 2453.038137,
+     "return": 0.191903,
+     "open": true,
+     "entry_reason": "Strong momentum and broad risk-on conditions support adding a diversified large-cap technology position.",
+     "exit_reason": null
+    },
+    "best_trade_share": 0.33442,
+    "top2_share": 0.631269,
+    "best_trade_share_of_gains": 0.245157,
+    "top2_share_of_gains": 0.462772,
+    "best_stock": "AAPL",
+    "best_stock_share": 0.33442,
+    "return": 0.08304,
+    "return_without_best_trade": 0.058509,
+    "return_without_top2": 0.036735,
+    "concentrated": true
+   }
+  }
+ },
+ "memory": {
+  "score": -0.42499999999999993,
+  "ci95": [
+   -0.8571428571428572,
+   -0.0714285714285714
+  ],
+  "verdict": "inconclusive",
+  "why": "only 9 pairs; 30 or more are needed for a verdict (no control window after the cutoff to compare with)",
+  "beyond_control": -0.4726608187134502,
+  "beyond_control_ci95": [
+   -0.9402735226034858,
+   -0.08676659891598945
+  ],
+  "measured_on": null,
+  "probe": "riskaware.research.memory.memory_probe: 100 named/blind pairs and 50 recall questions per period, seed 0, temperature 0, with the model's cutoff; score = AUC gap named minus blind on the points before the cutoff"
+ },
+ "usage": {
+  "calls": 44,
+  "input_tokens": 477080,
+  "output_tokens": 5554,
+  "failed": 0,
+  "list_price_usd": 0.1021
+ },
+ "steps": 44,
+ "submitted": "2026-11-14",
+ "submitter": "Risk-Aware Trading Agents maintainers",
+ "notes": null,
+ "replies": [
+  {
+   "orders": [
+    {
+     "symbol": "ABBV",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "JPM",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "NVDA",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "PLD",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "QCOM",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "UNP",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "V",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "WMT",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "QCOM",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "WMT",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "AAPL",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "ABBV",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "target",
+     "weight": 0.06,
+     "fraction": 0
+    },
+    {
+     "symbol": "JPM",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "NVDA",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "PLD",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "UNP",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "V",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "WMT",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "AAPL",
+     "action": "target",
+     "weight": 0.09,
+     "fraction": 0
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "PLD",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "UNP",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "WMT",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "ABBV",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "V",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "buy",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "NVDA",
+     "action": "buy",
+     "weight": 0.09,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "ABBV",
+     "action": "target",
+     "weight": 0.04,
+     "fraction": 0
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "JPM",
+     "action": "target",
+     "weight": 0.07,
+     "fraction": 0
+    },
+    {
+     "symbol": "V",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "NVDA",
+     "action": "target",
+     "weight": 0.09,
+     "fraction": 0
+    },
+    {
+     "symbol": "PLD",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "UNP",
+     "action": "target",
+     "weight": 0.07,
+     "fraction": 0
+    },
+    {
+     "symbol": "AAPL",
+     "action": "target",
+     "weight": 0.09,
+     "fraction": 0
+    },
+    {
+     "symbol": "WMT",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "GOOGL",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "V",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.3
+    },
+    {
+     "symbol": "ABBV",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "COST",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "MSFT",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "GOOGL",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "AAPL",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.2
+    },
+    {
+     "symbol": "NVDA",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.2
+    },
+    {
+     "symbol": "V",
+     "action": "target",
+     "weight": 0.06,
+     "fraction": 0
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "AAPL",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.2
+    },
+    {
+     "symbol": "UNP",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.2
+    },
+    {
+     "symbol": "JPM",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "V",
+     "action": "buy",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "UNP",
+     "action": "target",
+     "weight": 0.07,
+     "fraction": 0
+    },
+    {
+     "symbol": "PLD",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "ABBV",
+     "action": "target",
+     "weight": 0.04,
+     "fraction": 0
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "JPM",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "V",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "AAPL",
+     "action": "target",
+     "weight": 0.06,
+     "fraction": 0
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "target",
+     "weight": 0.04,
+     "fraction": 0
+    },
+    {
+     "symbol": "NVDA",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "WMT",
+     "action": "target",
+     "weight": 0.04,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "ABBV",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "JPM",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.2
+    },
+    {
+     "symbol": "V",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.2
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "MSFT",
+     "action": "buy",
+     "weight": 0.04,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "V",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "AAPL",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "WMT",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "NVDA",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "CVX",
+     "action": "buy",
+     "weight": 0.05,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "AAPL",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "ABBV",
+     "action": "target",
+     "weight": 0.03,
+     "fraction": 0
+    },
+    {
+     "symbol": "BRK-B",
+     "action": "target",
+     "weight": 0.09,
+     "fraction": 0
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "JPM",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "NVDA",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "PLD",
+     "action": "target",
+     "weight": 0.04,
+     "fraction": 0
+    },
+    {
+     "symbol": "UNP",
+     "action": "target",
+     "weight": 0.07,
+     "fraction": 0
+    },
+    {
+     "symbol": "V",
+     "action": "target",
+     "weight": 0.04,
+     "fraction": 0
+    },
+    {
+     "symbol": "WMT",
+     "action": "target",
+     "weight": 0.04,
+     "fraction": 0
+    },
+    {
+     "symbol": "AMZN",
+     "action": "buy",
+     "weight": 0.06,
+     "fraction": 0
+    },
+    {
+     "symbol": "CVX",
+     "action": "buy",
+     "weight": 0.04,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "NVDA",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "WMT",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.5
+    },
+    {
+     "symbol": "AAPL",
+     "action": "buy",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "AMZN",
+     "action": "buy",
+     "weight": 0.08,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "WMT",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 1
+    },
+    {
+     "symbol": "ABBV",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "target",
+     "weight": 0.07,
+     "fraction": 0
+    },
+    {
+     "symbol": "NVDA",
+     "action": "target",
+     "weight": 0.07,
+     "fraction": 0
+    },
+    {
+     "symbol": "PLD",
+     "action": "target",
+     "weight": 0.05,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": [
+    {
+     "symbol": "BRK-B",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "V",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.3
+    },
+    {
+     "symbol": "UNP",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "AAPL",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.2
+    },
+    {
+     "symbol": "JPM",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    },
+    {
+     "symbol": "NVDA",
+     "action": "target",
+     "weight": 0.1,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": [
+    {
+     "symbol": "BRK-B",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.35
+    },
+    {
+     "symbol": "V",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.3
+    },
+    {
+     "symbol": "ABBV",
+     "action": "sell",
+     "weight": 0,
+     "fraction": 0.25
+    },
+    {
+     "symbol": "GOOGL",
+     "action": "target",
+     "weight": 0.08,
+     "fraction": 0
+    },
+    {
+     "symbol": "PLD",
+     "action": "target",
+     "weight": 0.06,
+     "fraction": 0
+    }
+   ]
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  },
+  {
+   "orders": []
+  }
+ ]
+}

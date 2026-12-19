@@ -1,0 +1,31 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# From the repository root:
+#   docker compose -f docker/docker-compose.yml up -d   -> paper-trading scheduler + dashboard on http://localhost:8501
+# riskaware.yaml (from `riskaware init`) and an optional .env sit in the repository root.
+services:
+  scheduler:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    command: ["--config", "/config/riskaware.yaml", "schedule"]
+    env_file:
+      - path: ../.env
+        required: false
+    volumes:
+      - ../riskaware.yaml:/config/riskaware.yaml:ro
+      - riskaware-data:/data
+    restart: unless-stopped
+  dashboard:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    command: ["--config", "/config/riskaware.yaml", "dashboard", "--host", "0.0.0.0"]
+    env_file:
+      - path: ../.env
+        required: false
+    volumes:
+      - ../riskaware.yaml:/config/riskaware.yaml:ro
+      - riskaware-data:/data
+    ports: ["8501:8501"]
+volumes:
+  riskaware-data:

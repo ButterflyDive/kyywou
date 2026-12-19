@@ -1,0 +1,133 @@
+<!-- 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2020、2022、2026 年美股按时间点数据：价格、VIX 和宏观日程，免费 · 风险感知交易智能体</title>
+<meta name="description" content="免费、按时间点记录的三段美股数据，用于可复现的回测和 LLM 交易智能体：2020 年疫情暴跌、2022 年熊市和 2026 年。64 只大盘股和 25 个 ETF 的日线、VIX 期限结构和宏观日程，附 SHA-256 哈希，GitHub 和 Hugging Face 上都有。">
+<link rel="canonical" href="https://jackson-cmd.github.io/risk-aware-trading-agents/zh/point-in-time-market-data.html">
+<link rel="alternate" hreflang="en" href="https://jackson-cmd.github.io/risk-aware-trading-agents/point-in-time-market-data.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://jackson-cmd.github.io/risk-aware-trading-agents/zh/point-in-time-market-data.html">
+<link rel="alternate" hreflang="x-default" href="https://jackson-cmd.github.io/risk-aware-trading-agents/point-in-time-market-data.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jackson-cmd.github.io/risk-aware-trading-agents/zh/point-in-time-market-data.html">
+<meta property="og:title" content="2020、2022、2026 年美股按时间点数据：价格、VIX 和宏观日程">
+<meta property="og:description" content="2020 年暴跌、2022 年熊市和 2026 年的日线、VIX 期限结构和宏观日程，冻结保存并附 SHA-256 哈希，回测可以复现。">
+<meta property="og:image" content="https://jackson-cmd.github.io/risk-aware-trading-agents/assets/dashboard_zh.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/guide.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"美股按时间点数据：2020、2022、2026 年","description":"冻结保存、按时间点记录的三段美股数据，用于可复现的回测和 LLM 交易智能体基准：2020 年疫情暴跌和反弹、2022 年加息熊市、2026 年至 11 月 11 日。每段都有测试窗口之前两年起的日线（64 只美国大盘股和 25 个 ETF，按拆股调整的价格、分红、拆股和全收益系数）、VIX 期限结构（VIX9D、VIX、VIX3M）和 VVIX，附 SHA-256 哈希。这是 rta-bench-1 LLM 交易智能体榜单的行情数据；榜单的结论基于按发布时间回放的新闻，标题数据有许可限制、不随包分发。","inLanguage":"zh-Hans","url":"https://jackson-cmd.github.io/risk-aware-trading-agents/zh/point-in-time-market-data.html","sameAs":["https://github.com/jackson-cmd/risk-aware-trading-agents/tree/main/src/riskaware/research/data","https://huggingface.co/datasets/jacksonwangpro1/rta-bench-llm-trading-benchmark"],"keywords":["按时间点数据","美股数据","按时间点的股价","未来函数","新闻回测","VIX 期限结构","2020 年暴跌","2022 年熊市","LLM 交易智能体基准"],"license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"temporalCoverage":["2018-01-02/2022-12-30","2024-01-02/2026-11-11"],"creator":{"@type":"Organization","name":"Risk-Aware Trading Agents contributors","url":"https://github.com/jackson-cmd/risk-aware-trading-agents"},"distribution":[{"@type":"DataDownload","name":"2026 年价格","encodingFormat":"text/csv","contentUrl":"https://github.com/jackson-cmd/risk-aware-trading-agents/raw/main/src/riskaware/research/data/market_2026.csv.gz"},{"@type":"DataDownload","name":"2022 年价格","encodingFormat":"text/csv","contentUrl":"https://github.com/jackson-cmd/risk-aware-trading-agents/raw/main/src/riskaware/research/data/market_2022.csv.gz"},{"@type":"DataDownload","name":"2020 年价格","encodingFormat":"text/csv","contentUrl":"https://github.com/jackson-cmd/risk-aware-trading-agents/raw/main/src/riskaware/research/data/market_2020.csv.gz"},{"@type":"DataDownload","name":"2026 年价格（Hugging Face 上的 Parquet）","encodingFormat":"application/vnd.apache.parquet","contentUrl":"https://huggingface.co/datasets/jacksonwangpro1/rta-bench-llm-trading-benchmark/resolve/main/data/prices.parquet"},{"@type":"DataDownload","name":"2022 年价格（Hugging Face 上的 Parquet）","encodingFormat":"application/vnd.apache.parquet","contentUrl":"https://huggingface.co/datasets/jacksonwangpro1/rta-bench-llm-trading-benchmark/resolve/main/data/prices_2022.parquet"},{"@type":"DataDownload","name":"2020 年价格（Hugging Face 上的 Parquet）","encodingFormat":"application/vnd.apache.parquet","contentUrl":"https://huggingface.co/datasets/jacksonwangpro1/rta-bench-llm-trading-benchmark/resolve/main/data/prices_2020.parquet"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jackson-cmd.github.io/risk-aware-trading-agents/zh/"},{"@type":"ListItem","position":2,"name":"按时间点的市场数据","item":"https://jackson-cmd.github.io/risk-aware-trading-agents/zh/point-in-time-market-data.html"}]}</script>
+<link rel="icon" href="../icons/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>if("serviceWorker"in navigator)addEventListener("load",function(){navigator.serviceWorker.register("../sw.js",{updateViaCache:"none"}).catch(function(){})})</script>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="index.html">风险感知交易智能体</a>
+  <nav>
+    <a href="leaderboard.html">模型榜单</a>
+    <a href="news-backtesting.html">新闻回测</a>
+    <a href="https://github.com/jackson-cmd/risk-aware-trading-agents/blob/main/README_zh.md">GitHub</a>
+    <a href="../point-in-time-market-data.html" hreflang="en" lang="en">English</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+<p class="crumbs"><a href="index.html">首页</a> › 指南</p>
+<h1>2020、2022、2026 年美股按时间点数据</h1>
+<p class="lead">开源项目「风险感知交易智能体」的安装包里带了三段冻结的美股市场：2020 年疫情暴跌、2022 年熊市和 2026 年。每段都有日线价格、VIX 期限结构和宏观日程，每个值都是当天收盘时已知的样子。在上面跑的每个回测，在任何机器上都得出同样的数字；文件附带 SHA-256 哈希，论文可以准确引用。<a href="leaderboard.html">LLM 交易智能体榜单</a>就在这三段市场上交易，新闻按发布的那一分钟回放。榜单的结论基于这些新闻；标题数据有许可限制、不随包分发。</p>
+<div class="cta">
+  <a class="btn primary" href="https://github.com/jackson-cmd/risk-aware-trading-agents/tree/main/src/riskaware/research/data">数据文件</a>
+  <a class="btn" href="https://huggingface.co/datasets/jacksonwangpro1/rta-bench-llm-trading-benchmark">Hugging Face 上的数据</a>
+  <a class="btn" href="https://github.com/jackson-cmd/risk-aware-trading-agents/blob/main/docs/zh/research.md">研究工具箱文档</a>
+</div>
+
+<h2 id="periods">三个时段</h2>
+<div class="table-wrap"><table>
+  <tr><th>时段</th><th>测试窗口</th><th>价格起点</th><th>基准里回放的新闻</th><th>行情</th></tr>
+  <tr><td>2026</td><td>2026-01-02 到 2026-11-11</td><td>2024-01-02（719 个交易日）</td><td>16,945 条：16,249 条新闻标题和 696 份 SEC 8-K 公告</td><td>SPY 涨 12.1%，三月最大回撤 -8.9%</td></tr>
+  <tr><td>2022</td><td>2022-01-03 到 2022-12-30</td><td>2020-01-02（756 个交易日）</td><td>29,300 条新闻标题</td><td>SPY 跌 18.2%，纳斯达克 100 跌 32.6%：美联储加息八次，六月 CPI 超过 9%</td></tr>
+  <tr><td>2020</td><td>2020-01-02 到 2020-12-31</td><td>2018-01-02（756 个交易日）</td><td>19,618 条新闻标题</td><td>SPY 在 23 个交易日里跌 34%，VIX 收盘最高 82.7，全年仍涨 18.3%</td></tr>
+</table></div>
+<p>每个测试窗口之前的两年，是为了让 200 日 EMA、52 周高点这类慢指标在窗口第一个交易日就完全预热好。三段行情是特意挑得不一样的：只在一种市场里表现好的策略或 LLM，说明不了多少。</p>
+
+<h2>每段里面有什么</h2>
+<div class="table-wrap"><table>
+  <tr><th>部分</th><th>内容</th></tr>
+  <tr><td>股票</td><td>64 只美国大盘股的日线，即 megacap、tech 和 defensive 三个股票池</td></tr>
+  <tr><td>ETF</td><td>25 个指数、行业和债券 ETF：SPY、QQQ、IWM、DIA、VTI、RSP、11 个行业 SPDR、BIL、SGOV、SHV、SHY、IEF、TLT、HYG、LQD</td></tr>
+  <tr><td>波动率</td><td>VIX9D、VIX 和 VIX3M（VIX 期限结构）以及 VVIX</td></tr>
+  <tr><td>跨资产</td><td>GLD（黄金）、USO（原油）、UUP（美元），2026 年另有 IBIT（比特币）：和股市同时收盘的 ETF</td></tr>
+  <tr><td>日程</td><td>FOMC 议息、CPI、PPI 和非农，都是事先公布的日期</td></tr>
+</table></div>
+<p>有几个代码上市得晚，所以数据开始得也晚：XLC 从 2018 年 6 月、CRWD 从 2019 年 6 月、SGOV 从 2020 年 6 月、IBIT 从 2024 年 1 月开始。</p>
+<p>新闻不在这份数据里。榜单回放的是这 64 只股票有许可的新闻标题（只有标题），2026 年另有带 SEC 受理时间的 8-K 公告，每条从发布之后的第一个收盘起才算数。榜单的结论基于这些新闻；标题数据有许可限制、不随包分发。</p>
+
+<h2>文件和字段</h2>
+<p>每个时段是 <code>src/riskaware/research/data/</code> 里的一个价格文件和一份清单，清单列出时间范围、股票代码和文件的 SHA-256。</p>
+<div class="table-wrap"><table>
+  <tr><th>时段</th><th>价格</th><th>清单</th></tr>
+  <tr><td>2026</td><td><code>market_2026.csv.gz</code>（1.4 MB，69,738 行）</td><td><code>manifest.json</code></td></tr>
+  <tr><td>2022</td><td><code>market_2022.csv.gz</code>（1.5 MB，72,466 行）</td><td><code>manifest_2022.json</code></td></tr>
+  <tr><td>2020</td><td><code>market_2020.csv.gz</code>（1.4 MB，71,490 行）</td><td><code>manifest_2020.json</code></td></tr>
+</table></div>
+<pre>date,symbol,open,high,low,close,volume,adj,dividend,split
+2026-04-08,NVDA,...</pre>
+<ul>
+  <li><code>open</code> 到 <code>close</code>：只按拆股调整的价格；</li>
+  <li><code>adj</code>：换算成全收益价格的系数（复权收盘价除以收盘价）；</li>
+  <li><code>dividend</code>、<code>split</code>：当天的现金分红和拆股比例。</li>
+</ul>
+
+<h2>读取数据</h2>
+<pre>from riskaware.research.data import bundled_market
+
+market = bundled_market("2022")    # "2026"（默认）、"2022" 或 "2020"
+aapl = market.frame("AAPL")        # 全收益 OHLCV，2020-01-02 到 2022-12-30
+traded = market.raw("AAPL")        # 按拆股调整的价格、分红、拆股、复权系数
+vix = market.raw("^VIX")["close"]
+
+import pandas as pd                # 也可以直接读文件
+prices = pd.read_csv("src/riskaware/research/data/market_2020.csv.gz", parse_dates=["date"])</pre>
+<p>不安装也能用：三个时段的价格都在 <a href="https://huggingface.co/datasets/jacksonwangpro1/rta-bench-llm-trading-benchmark">Hugging Face</a> 上，是 Parquet 格式，可在线浏览，另有原始文件。</p>
+<pre>import pandas as pd             # 读 Parquet 需要 pyarrow
+base = "https://huggingface.co/datasets/jacksonwangpro1/rta-bench-llm-trading-benchmark/resolve/main/data/"
+prices = pd.read_parquet(base + "prices.parquet")        # 2026 年；另两段是 prices_2022.parquet 和 prices_2020.parquet</pre>
+<p>榜单的结果在 <a href="../assets/data/leaderboard.json">leaderboard.json</a>，条目在 <a href="https://github.com/jackson-cmd/risk-aware-trading-agents/tree/main/leaderboard/entries">leaderboard/entries</a>。</p>
+
+<h2>按天查看</h2>
+<p>这份数据的价值在于每一天当时知道什么。<code>riskaware research day 2026-04-08</code>（MCP 里是 <code>market_day</code>）会列出那天收盘时已知的全部信息：市场状态、VIX 和期限结构、恐慌贪婪、板块广度、未来两周的宏观日程，以及每只股票的涨跌、技术指标和技术形态。三个测试窗口里的任何一天都可以，命令会自己找到对应的时段。</p>
+
+<h2>「按时间点」在这里指什么</h2>
+<ul>
+  <li>技术指标只用更早的 K 线计算；测试会把某天之后的数据全部改掉，检查那天的值不变。</li>
+  <li>新闻从它发布之后的第一个收盘起才算数（提前收盘日是 13:00）。</li>
+  <li>VIX 指数 16:15 收盘，比股票晚一刻钟；决策发生在收盘之后、次日开盘之前，这时它已经知道了。</li>
+  <li>期货、美元指数和比特币本身在股市收盘后才结算，所以没有放进来。</li>
+</ul>
+
+<h2>引用</h2>
+<p>引用这个仓库（<a href="https://github.com/jackson-cmd/risk-aware-trading-agents/blob/main/CITATION.cff">CITATION.cff</a> 给出引用格式），并写明时段的数据版本（<code>2026-11-11</code>、<code>2022-12-30</code> 或 <code>2020-12-31</code>）和清单里价格文件的 SHA-256。每次实验自己的清单还会记下项目版本和 commit。</p>
+
+<h2>来源和局限</h2>
+<ul>
+  <li>价格来自 Yahoo Finance 的日线，<code>scripts/build_market_bundle.py</code> 可以重建。价格按建文件那天（2026 年 11 月）之前的全部拆股调整过，所以后来拆过股的股票，价格比当时的报价小：NVDA 2020 年的价格因为 2021 和 2024 年两次拆股被除以了 40。收益率不受影响。</li>
+  <li>股票池是今天的大盘股，是事后挑的，2020 和 2022 年也用这一份（幸存者偏差）：策略之间互相比、和等权组合比，不要只和 SPY 比。</li>
+  <li>基准里的新闻只有一个标题来源（2026 年另有 SEC 公告），所以多数报道只有单一出处。</li>
+</ul>
+
+<h2>更多指南</h2>
+<div class="more">
+  <a href="news-backtesting.html">新闻回测，不用未来函数<span>按时间点回放新闻和防偷看检查</span></a>
+  <a href="leaderboard.html">LLM 交易智能体榜单<span>LLM 在三个时段里交易，盲测和实名</span></a>
+  <a href="llm-trading-benchmarks.html">LLM 交易智能体基准对比<span>rta-bench-1 和另外八个基准有什么不同</span></a>
+</div>
+</main>
+
+<footer><div class="wrap">MIT 开源协议 · 不构成投资建议 · 请先用模拟盘 · <a href="https://github.com/jackson-cmd/risk-aware-trading-agents">GitHub</a> · <a href="../point-in-time-market-data.html" hreflang="en">English</a></div></footer>
+</body>
+</html>

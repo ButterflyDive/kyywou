@@ -1,0 +1,137 @@
+<!-- 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Point-in-time US stock market data for 2020, 2022 and 2026: prices, VIX and the macro calendar · Risk-Aware Trading Agents</title>
+<meta name="description" content="Free point-in-time data for three US stock markets, for reproducible backtests and LLM trading agents: the 2020 COVID crash, the 2022 bear market and 2026. Daily prices for 64 large caps and 25 ETFs, the VIX term structure and the macro calendar, with SHA-256 hashes, on GitHub and Hugging Face.">
+<link rel="canonical" href="https://jackson-cmd.github.io/risk-aware-trading-agents/point-in-time-market-data.html">
+<link rel="alternate" hreflang="en" href="https://jackson-cmd.github.io/risk-aware-trading-agents/point-in-time-market-data.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://jackson-cmd.github.io/risk-aware-trading-agents/zh/point-in-time-market-data.html">
+<link rel="alternate" hreflang="x-default" href="https://jackson-cmd.github.io/risk-aware-trading-agents/point-in-time-market-data.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jackson-cmd.github.io/risk-aware-trading-agents/point-in-time-market-data.html">
+<meta property="og:title" content="Point-in-time US stock market data for 2020, 2022 and 2026">
+<meta property="og:description" content="Daily prices, the VIX term structure and the macro calendar for the 2020 crash, the 2022 bear market and 2026, frozen with SHA-256 hashes for reproducible backtests.">
+<meta property="og:image" content="https://jackson-cmd.github.io/risk-aware-trading-agents/assets/dashboard_en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/guide.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Point-in-time US stock market data: 2020, 2022 and 2026","description":"A frozen, point-in-time copy of three US stock markets for reproducible backtests and LLM trading agent benchmarks: the 2020 COVID crash and rebound, the 2022 rate-hike bear market, and 2026 to 11 November. Each period has daily bars from two years before its test window for 64 large-cap stocks and 25 ETFs (split-adjusted prices, dividends, splits and a total-return factor), the VIX term structure (VIX9D, VIX, VIX3M) and VVIX, with SHA-256 hashes. It is the market data of the rta-bench-1 LLM trading leaderboard, whose results are based on news replayed by publication time; the headline data has license restrictions and is not distributed.","url":"https://jackson-cmd.github.io/risk-aware-trading-agents/point-in-time-market-data.html","sameAs":["https://github.com/jackson-cmd/risk-aware-trading-agents/tree/main/src/riskaware/research/data","https://huggingface.co/datasets/jacksonwangpro1/rta-bench-llm-trading-benchmark"],"keywords":["point-in-time data","stock market data","point-in-time stock prices","look-ahead bias","news backtesting without look-ahead bias","VIX term structure","COVID crash","2022 bear market","LLM trading agent benchmark"],"license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"inLanguage":"en","temporalCoverage":["2018-01-02/2022-12-30","2024-01-02/2026-11-11"],"creator":{"@type":"Organization","name":"Risk-Aware Trading Agents contributors","url":"https://github.com/jackson-cmd/risk-aware-trading-agents"},"variableMeasured":["open","high","low","close","volume","dividend","split","total-return factor"],"distribution":[{"@type":"DataDownload","name":"Prices, 2026 period","encodingFormat":"text/csv","contentUrl":"https://github.com/jackson-cmd/risk-aware-trading-agents/raw/main/src/riskaware/research/data/market_2026.csv.gz"},{"@type":"DataDownload","name":"Prices, 2022 period","encodingFormat":"text/csv","contentUrl":"https://github.com/jackson-cmd/risk-aware-trading-agents/raw/main/src/riskaware/research/data/market_2022.csv.gz"},{"@type":"DataDownload","name":"Prices, 2020 period","encodingFormat":"text/csv","contentUrl":"https://github.com/jackson-cmd/risk-aware-trading-agents/raw/main/src/riskaware/research/data/market_2020.csv.gz"},{"@type":"DataDownload","name":"Prices, 2026 period (Parquet on Hugging Face)","encodingFormat":"application/vnd.apache.parquet","contentUrl":"https://huggingface.co/datasets/jacksonwangpro1/rta-bench-llm-trading-benchmark/resolve/main/data/prices.parquet"},{"@type":"DataDownload","name":"Prices, 2022 period (Parquet on Hugging Face)","encodingFormat":"application/vnd.apache.parquet","contentUrl":"https://huggingface.co/datasets/jacksonwangpro1/rta-bench-llm-trading-benchmark/resolve/main/data/prices_2022.parquet"},{"@type":"DataDownload","name":"Prices, 2020 period (Parquet on Hugging Face)","encodingFormat":"application/vnd.apache.parquet","contentUrl":"https://huggingface.co/datasets/jacksonwangpro1/rta-bench-llm-trading-benchmark/resolve/main/data/prices_2020.parquet"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jackson-cmd.github.io/risk-aware-trading-agents/"},{"@type":"ListItem","position":2,"name":"Point-in-time market data","item":"https://jackson-cmd.github.io/risk-aware-trading-agents/point-in-time-market-data.html"}]}</script>
+<link rel="icon" href="icons/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<script>if("serviceWorker"in navigator)addEventListener("load",function(){navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).catch(function(){})})</script>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="./">Risk-Aware Trading Agents</a>
+  <nav>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="news-backtesting.html">News backtesting</a>
+    <a href="https://github.com/jackson-cmd/risk-aware-trading-agents">GitHub</a>
+    <a href="zh/point-in-time-market-data.html" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+<p class="crumbs"><a href="./">Home</a> › Guides</p>
+<h1>Point-in-time US stock market data for 2020, 2022 and 2026</h1>
+<p class="lead">Three frozen US stock markets ship with the open-source Risk-Aware Trading Agents package: the 2020 COVID crash, the 2022 bear market and 2026. Each has daily prices, the VIX term structure and the macro calendar, every value as it was known at that day's close. Every backtest run on it gives the same numbers on any machine, and the files carry SHA-256 hashes that a paper can cite. The <a href="leaderboard.html">LLM trading leaderboard</a> trades these markets with news replayed by the minute it was published. Its results are based on that news; the headline data has license restrictions and is not distributed with the package.</p>
+<div class="cta">
+  <a class="btn primary" href="https://github.com/jackson-cmd/risk-aware-trading-agents/tree/main/src/riskaware/research/data">The data files</a>
+  <a class="btn" href="https://huggingface.co/datasets/jacksonwangpro1/rta-bench-llm-trading-benchmark">On Hugging Face</a>
+  <a class="btn" href="https://github.com/jackson-cmd/risk-aware-trading-agents/blob/main/docs/research.md">Research kit docs</a>
+</div>
+
+<h2 id="periods">Three periods</h2>
+<div class="table-wrap"><table>
+  <tr><th>Period</th><th>Test window</th><th>Prices from</th><th>News replayed in the benchmark</th><th>The market</th></tr>
+  <tr><td>2026</td><td>2026-01-02 to 2026-11-11</td><td>2024-01-02 (719 trading days)</td><td>16,945 items: 16,249 headlines and 696 SEC 8-K filings</td><td>SPY +12.1%, with a −8.9% drawdown in March</td></tr>
+  <tr><td>2022</td><td>2022-01-03 to 2022-12-30</td><td>2020-01-02 (756 trading days)</td><td>29,300 headlines</td><td>SPY −18.2% and the Nasdaq 100 −32.6%: eight Fed hikes, CPI above 9% in June</td></tr>
+  <tr><td>2020</td><td>2020-01-02 to 2020-12-31</td><td>2018-01-02 (756 trading days)</td><td>19,618 headlines</td><td>SPY −34% in 23 trading days with VIX closing at 82.7, then +18.3% for the year</td></tr>
+</table></div>
+<p>The two years before each test window are there so that slow indicators such as the 200-day EMA and the 52-week high are fully warmed up on its first trading day. The three markets differ on purpose: a strategy or an LLM that only did well in one kind of market says little.</p>
+
+<h2>What is inside each period</h2>
+<div class="table-wrap"><table>
+  <tr><th>Part</th><th>Contents</th></tr>
+  <tr><td>Stocks</td><td>Daily bars for 64 large-cap US stocks: the megacap, tech and defensive watchlists</td></tr>
+  <tr><td>ETFs</td><td>25 index, sector and bond ETFs: SPY, QQQ, IWM, DIA, VTI, RSP, the 11 sector SPDRs, BIL, SGOV, SHV, SHY, IEF, TLT, HYG, LQD</td></tr>
+  <tr><td>Volatility</td><td>VIX9D, VIX and VIX3M (the VIX term structure) and VVIX</td></tr>
+  <tr><td>Cross-asset</td><td>GLD (gold), USO (oil), UUP (US dollar), and IBIT (bitcoin) in 2026: ETFs that close with the stock market</td></tr>
+  <tr><td>Calendar</td><td>FOMC decisions, CPI, PPI and jobs reports, as scheduled in advance</td></tr>
+</table></div>
+<p>A few symbols begin later than their file because they started trading later: XLC in June 2018, CRWD in June 2019, SGOV in June 2020 and IBIT in January 2024.</p>
+<p>The news is not part of the data. The leaderboard replays licensed headlines (titles only) for the 64 stocks, and in 2026 also SEC 8-K filings with the time SEC accepted them, each from the first close after it was published. Its results are based on that news; the headline data has license restrictions and is not distributed with the package.</p>
+
+<h2>Files and columns</h2>
+<p>Each period is a price file and a manifest in <code>src/riskaware/research/data/</code>; the manifest lists the dates, the symbols and the SHA-256 of the file.</p>
+<div class="table-wrap"><table>
+  <tr><th>Period</th><th>Prices</th><th>Manifest</th></tr>
+  <tr><td>2026</td><td><code>market_2026.csv.gz</code> (1.4 MB, 69,738 rows)</td><td><code>manifest.json</code></td></tr>
+  <tr><td>2022</td><td><code>market_2022.csv.gz</code> (1.5 MB, 72,466 rows)</td><td><code>manifest_2022.json</code></td></tr>
+  <tr><td>2020</td><td><code>market_2020.csv.gz</code> (1.4 MB, 71,490 rows)</td><td><code>manifest_2020.json</code></td></tr>
+</table></div>
+<pre>date,symbol,open,high,low,close,volume,adj,dividend,split
+2026-04-08,NVDA,...</pre>
+<ul>
+  <li><code>open</code> to <code>close</code>: prices adjusted for splits only;</li>
+  <li><code>adj</code>: the factor that turns them into total-return prices (adjusted close divided by close);</li>
+  <li><code>dividend</code>, <code>split</code>: the cash dividend and the split ratio of that day.</li>
+</ul>
+
+<h2>Load it</h2>
+<pre>from riskaware.research.data import bundled_market
+
+market = bundled_market("2022")    # "2026" (the default), "2022" or "2020"
+aapl = market.frame("AAPL")        # total-return OHLCV, 2020-01-02 to 2022-12-30
+traded = market.raw("AAPL")        # split-adjusted prices, dividends, splits, adj factor
+vix = market.raw("^VIX")["close"]
+
+import pandas as pd                # or read a file directly
+prices = pd.read_csv("src/riskaware/research/data/market_2020.csv.gz", parse_dates=["date"])</pre>
+<p>Without installing anything: the prices of all three periods are on <a href="https://huggingface.co/datasets/jacksonwangpro1/rta-bench-llm-trading-benchmark">Hugging Face</a> as Parquet, with a data viewer and the original files.</p>
+<pre>import pandas as pd             # needs pyarrow for Parquet
+base = "https://huggingface.co/datasets/jacksonwangpro1/rta-bench-llm-trading-benchmark/resolve/main/data/"
+prices = pd.read_parquet(base + "prices.parquet")        # 2026; prices_2022.parquet and prices_2020.parquet for the others</pre>
+<p>The leaderboard's results are in <a href="assets/data/leaderboard.json">leaderboard.json</a> and its entries in <a href="https://github.com/jackson-cmd/risk-aware-trading-agents/tree/main/leaderboard/entries">leaderboard/entries</a>.</p>
+
+<h2>One day at a time</h2>
+<p>The point of the data is what was known on each day. <code>riskaware research day 2026-04-08</code> (or <code>market_day</code> over MCP) shows everything known at that close: the market regime, VIX and its term structure, fear and greed, sector breadth, the macro events of the next two weeks, and for each stock its returns, indicators and technical setups. Any day of the three test windows works; the command picks the period that holds it.</p>
+<pre>2026-04-08 (Wednesday)  decided after the close (16:00 New York); orders fill at the next open, 2026-04-09
+Regime: UNCERTAIN (Uncertain: hold, no selling, buy only at strong support)
+VIX 21.04  VIX9D 19.16  VIX3M 22.68  VVIX 111.07  term structure contango  fear &amp; greed 54.47
+Scheduled: CPI inflation 2026-04-10, PPI producer prices 2026-04-14</pre>
+
+<h2>What "point in time" means here</h2>
+<ul>
+  <li>Indicators are computed only from earlier bars; the tests change everything after a day and check that the day's values do not move.</li>
+  <li>News counts from the first close after its publication time (13:00 on early-close days).</li>
+  <li>VIX indices close at 16:15, a quarter of an hour after stocks; decisions are taken after the close, before the next open, when they are known.</li>
+  <li>Futures, the dollar index and bitcoin itself are left out because they settle after the stock close.</li>
+</ul>
+
+<h2>Cite it</h2>
+<p>Cite the repository (its <a href="https://github.com/jackson-cmd/risk-aware-trading-agents/blob/main/CITATION.cff">CITATION.cff</a> gives the citation) with the period's data version (<code>2026-11-11</code>, <code>2022-12-30</code> or <code>2020-12-31</code>) and the SHA-256 of its price file from its manifest. Every experiment's own manifest records the package version and commit.</p>
+
+<h2>Sources and limits</h2>
+<ul>
+  <li>Prices come from Yahoo Finance daily bars; <code>scripts/build_market_bundle.py</code> rebuilds the files. They are adjusted for every split up to the day a file was built (November 2026), so a stock that split later shows smaller prices than were quoted at the time: NVDA's 2020 prices are divided by 40 for its 2021 and 2024 splits. Returns are not affected.</li>
+  <li>The stock lists are today's large caps, chosen with hindsight and used for 2020 and 2022 too (survivorship bias): compare strategies with each other and with the equal-weight universe, not only with SPY.</li>
+  <li>The benchmark's news is one headline feed, plus SEC filings in 2026, so most stories have a single source.</li>
+</ul>
+
+<h2>More guides</h2>
+<div class="more">
+  <a href="news-backtesting.html">News backtesting without look-ahead bias<span>Point-in-time replay and the look-ahead check</span></a>
+  <a href="leaderboard.html">LLM trading leaderboard<span>LLMs trading the three periods, blind and named</span></a>
+  <a href="llm-trading-benchmarks.html">LLM trading benchmarks compared<span>How rta-bench-1 differs from eight others</span></a>
+</div>
+</main>
+
+<footer><div class="wrap">MIT License · Not financial advice · Paper trade first · <a href="https://github.com/jackson-cmd/risk-aware-trading-agents">GitHub</a> · <a href="zh/point-in-time-market-data.html" hreflang="zh-Hans">中文</a></div></footer>
+</body>
+</html>

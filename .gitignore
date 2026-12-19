@@ -1,0 +1,35 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# secrets and local state
+.env
+*.env
+!.env.example
+riskaware.yaml
+!examples/configs/*.yaml
+tiger_openapi_config.properties
+*_token.json
+
+# outputs
+backtests/
+*.log
+.DS_Store
+.ipynb_checkpoints/
+dist-mcpb/
+
+# the research headline files (headline titles, SEC 8-K) are licensed: never in git or in a package
+# (riskaware/news/files.py says where the code looks for your own copy)
+news_*.jsonl.gz

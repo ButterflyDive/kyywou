@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Guides and docs / 指南和文档
+    url: https://jackson-cmd.github.io/risk-aware-trading-agents/
+    about: How the agents decide, news backtesting without look-ahead, the 2026 dataset, LLM agents / 智能体怎么决策、不用未来函数的新闻回测、2026 年数据、LLM 智能体
